@@ -17,7 +17,7 @@ export const AimSection: React.FC = () => {
           Aim of the experiment
         </h2>
         <p className="text-[15px] text-slate-800 leading-relaxed">
-          To verify the Brewster&apos;s law and to find the Brewster&apos;s angle (θ<sub>B</sub>) for transparent dielectric materials (Topaz, Crown Glass, and Flint Glass) across different surrounding media.
+          To determine the refractive index of a given transparent medium (Topaz, Crown Glass, and Flint Glass) by measuring its Brewster&apos;s angle using a laser beam, and to study the phenomenon of polarization of light by reflection.
         </p>
       </div>
 

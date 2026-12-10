@@ -30,7 +30,7 @@ export const SimulationSection: React.FC = () => {
       <div className="bg-[#1976d2] text-white px-4 py-2.5 flex items-center justify-between shadow-xs">
         <div className="flex items-center gap-2">
           <h2 className="text-sm sm:text-base font-semibold tracking-wide font-sans">
-            Brewster&apos;s Angle Determination
+            To determine the Brewster&apos;s Angle using Laser Beam
           </h2>
         </div>
 
