@@ -1,6 +1,6 @@
 ## Introduction
 
-**Discipline | Information Technology**
+**Discipline** | Information Technology
 :--|:--|
 **Lab** | Engineering Physics Virtual Lab
 **Experiment** | Brewster's Angle and Laser Beam
@@ -14,12 +14,12 @@ The simulation helps students understand the relationship between Brewster's Ang
 **Name of Developer |** Anand Kumar
 :--|:--|
 **Institute** | Rajkiya Engineering College, Banda
-**Email id** | [Enter your email address]
+**Email id** | [anandakkumar81@gmail.com]
 **Department** | Information Technology
 
 ### Contributors List
 
 SrNo | Name | Faculty or Student | Department | Institute | Email id
 :--|:--|:--|:--|:--|:--|
-1 | Anand Kumar | Student | Information Technology | Rajkiya Engineering College, Banda | [Your Email]
+1 | Anand Kumar | Student | Information Technology | Rajkiya Engineering College, Banda | [anandakkumar81@gmail.com]
 2 | [Contributor Name] | [Student/Faculty] | [Department] | [Institute] | [Email ID]
