@@ -1,4 +1,4 @@
-## Introduction
+# Brewster's Angle Determination — Laser Optics Virtual Lab
 
 <b>Discipline | <b>Physical Sciences (Physics)
 :--|:--|
