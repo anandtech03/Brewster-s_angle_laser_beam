@@ -1,22 +1,25 @@
-# Brewster's Angle Determination — Laser Optics Virtual Lab
+## Introduction
 
-<b>Discipline | <b>Physical Sciences (Physics)
+**Discipline | Information Technology**
 :--|:--|
-<b> Lab | <b> Laser Optics Virtual Laboratory
-<b> Experiment | <b> Brewster's Angle Determination
+**Lab** | Engineering Physics Virtual Lab
+**Experiment** | Brewster's Angle and Laser Beam
 
 ### About the Experiment
 
-This Virtual Labs Phase 3 experiment implements the **Brewster's Angle Determination** simulation modeled after the Amrita Virtual Labs Laser Optics setup, enhanced for clear student comprehension. Learners drag and assemble 5 optical bench instruments (**Material Holder**, **Polariser**, **Detector**, **Current Output Unit**, and **Emitter**), toggle between **Side View** and **Top View**, select surrounding media (**Air**, **Helium**, **Hydrogen**, **Carbon Dioxide**) and dielectric materials (**Topaz µ = 1.607**, **Crown Glass µ = 1.52**, **Flint Glass µ = 1.57**), switch on the light source, rotate the plate from **−90° to +90°** with a live magnified 360° protractor and visible laser rays, observe the detector current minimum at Brewster's angle ($\theta_B$), plot the dip curve, and verify $\tan\theta_B = \mu_2 / \mu_1$.
+This experiment demonstrates the phenomenon of polarization of light by reflection and helps determine Brewster's Angle using a laser beam. The virtual lab provides an interactive environment where students can adjust the angle of incidence, observe reflected and refracted rays, record experimental observations, and calculate the refractive index of the given medium.
 
-<b>Name of Developer | <b> Virtual Labs Optics Team
+The simulation helps students understand the relationship between Brewster's Angle and the refractive index of a transparent medium through visualization and practical experimentation.
+
+**Name of Developer |** Anand Kumar
 :--|:--|
-<b> Institute | <b> Virtual Labs Initiative
-<b> Email id | <b> support@vlabs.ac.in
-<b> Department | <b> Physics & Photonics
+**Institute** | Rajkiya Engineering College, Banda
+**Email id** | [Enter your email address]
+**Department** | Information Technology
 
 ### Contributors List
 
 SrNo | Name | Faculty or Student | Department | Institute | Email id
 :--|:--|:--|:--|:--|:--|
-1 | Optics Lab Developer | Faculty / Developer | Physics | Virtual Labs | support@vlabs.ac.in
+1 | Anand Kumar | Student | Information Technology | Rajkiya Engineering College, Banda | [Your Email]
+2 | [Contributor Name] | [Student/Faculty] | [Department] | [Institute] | [Email ID]
