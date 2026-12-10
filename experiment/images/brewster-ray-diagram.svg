@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260">
+  <rect width="420" height="260" fill="#ffffff" />
+  <rect x="0" y="0" width="420" height="135" fill="#f8fafc" />
+  <rect x="0" y="135" width="420" height="125" fill="#e0f2fe" />
+  <line x1="15" y1="135" x2="405" y2="135" stroke="#0284c7" stroke-width="2.2" />
+  <line x1="210" y1="18" x2="210" y2="245" stroke="#1d4ed8" stroke-width="1.4" stroke-dasharray="6 4" />
+  <text x="218" y="28" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e40af">N (Normal)</text>
+  <line x1="65" y1="36" x2="210" y2="135" stroke="#dc2626" stroke-width="2.8" />
+  <text x="58" y="26" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#b91c1c">Incident Ray (p-pol)</text>
+  <line x1="210" y1="135" x2="355" y2="36" stroke="#ef4444" stroke-width="1.8" stroke-dasharray="5 3" />
+  <text x="275" y="26" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#dc2626">Reflected (Ir → 0 at θB)</text>
+  <line x1="210" y1="135" x2="282" y2="242" stroke="#dc2626" stroke-width="2.6" />
+  <text x="290" y="232" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#b91c1c">Refracted Ray</text>
+  <path d="M 228 122 L 241 141 L 222 154" fill="none" stroke="#15803d" stroke-width="1.8" />
+  <text x="248" y="146" font-family="sans-serif" font-size="12" font-weight="bold" fill="#15803d">90°</text>
+  <text x="172" y="96" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1e3a8a">θ₁ = θB</text>
+  <text x="220" y="196" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#0369a1">θ₂</text>
+  <text x="20" y="125" font-family="sans-serif" font-size="11" font-weight="bold" fill="#475569">Air (n₁ = 1.00)</text>
+  <text x="20" y="155" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0369a1">Glass (n₂ = 1.50)</text>
+</svg>

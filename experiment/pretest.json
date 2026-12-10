@@ -1,0 +1,1705 @@
+{
+  "version": 2,
+  "questions": [
+    {
+      "question": "What property of light waves makes polarization possible?",
+      "answers": {
+        "a": "Light is a longitudinal compression wave.",
+        "b": "Light is a transverse electromagnetic wave.",
+        "c": "Light travels faster in glass than in vacuum.",
+        "d": "Light has zero momentum."
+      },
+      "explanations": {
+        "a": "Incorrect. Only transverse waves (whose electric and magnetic field vibrations are perpendicular to propagation) can be polarized.",
+        "b": "Correct! Only transverse waves (whose electric and magnetic field vibrations are perpendicular to propagation) can be polarized.",
+        "c": "Incorrect. Only transverse waves (whose electric and magnetic field vibrations are perpendicular to propagation) can be polarized.",
+        "d": "Incorrect. Only transverse waves (whose electric and magnetic field vibrations are perpendicular to propagation) can be polarized."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "For how long does a single atomic emitter in an ordinary light source radiate a coherent polarized wavetrain?",
+      "answers": {
+        "a": "Roughly 10^-8 s",
+        "b": "Roughly 1 s",
+        "c": "Roughly 10^-2 s",
+        "d": "Roughly 10^3 s"
+      },
+      "explanations": {
+        "a": "Correct! Atomic emitters radiate short wavetrains lasting about 10^-8 s, producing rapidly varying polarization states in natural light.",
+        "b": "Incorrect. Atomic emitters radiate short wavetrains lasting about 10^-8 s, producing rapidly varying polarization states in natural light.",
+        "c": "Incorrect. Atomic emitters radiate short wavetrains lasting about 10^-8 s, producing rapidly varying polarization states in natural light.",
+        "d": "Incorrect. Atomic emitters radiate short wavetrains lasting about 10^-8 s, producing rapidly varying polarization states in natural light."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Natural unpolarized light can be decomposed into two incoherent, orthogonal, linearly polarized components with what intensity split?",
+      "answers": {
+        "a": "100% horizontal, 0% vertical",
+        "b": "75% horizontal, 25% vertical",
+        "c": "50% horizontal, 50% vertical",
+        "d": "90% horizontal, 10% vertical"
+      },
+      "explanations": {
+        "a": "Incorrect. Randomly polarized natural light resolves equally into 50% horizontal and 50% vertical orthogonal linear states.",
+        "b": "Incorrect. Randomly polarized natural light resolves equally into 50% horizontal and 50% vertical orthogonal linear states.",
+        "c": "Correct! Randomly polarized natural light resolves equally into 50% horizontal and 50% vertical orthogonal linear states.",
+        "d": "Incorrect. Randomly polarized natural light resolves equally into 50% horizontal and 50% vertical orthogonal linear states."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What is plane-polarized light?",
+      "answers": {
+        "a": "Light whose vibrations occur uniformly in all directions around the ray.",
+        "b": "Light whose electric field vibrations are confined to a single plane.",
+        "c": "Light that contains only ultraviolet wavelengths.",
+        "d": "Light that never undergoes refraction."
+      },
+      "explanations": {
+        "a": "Incorrect. In plane-polarized (linearly polarized) light, electric field oscillations are restricted to one fixed plane.",
+        "b": "Correct! In plane-polarized (linearly polarized) light, electric field oscillations are restricted to one fixed plane.",
+        "c": "Incorrect. In plane-polarized (linearly polarized) light, electric field oscillations are restricted to one fixed plane.",
+        "d": "Incorrect. In plane-polarized (linearly polarized) light, electric field oscillations are restricted to one fixed plane."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What happens to unpolarized light when it strikes a transparent dielectric surface at Brewster’s angle?",
+      "answers": {
+        "a": "The reflected ray becomes completely plane-polarized perpendicular to the plane of incidence (s-polarized).",
+        "b": "The transmitted ray is completely absorbed.",
+        "c": "The reflected ray becomes completely p-polarized.",
+        "d": "No refraction takes place."
+      },
+      "explanations": {
+        "a": "Correct! At Brewster’s angle, the p-polarized component has zero reflectance (Rp = 0), so only s-polarized light is reflected.",
+        "b": "Incorrect. At Brewster’s angle, the p-polarized component has zero reflectance (Rp = 0), so only s-polarized light is reflected.",
+        "c": "Incorrect. At Brewster’s angle, the p-polarized component has zero reflectance (Rp = 0), so only s-polarized light is reflected.",
+        "d": "Incorrect. At Brewster’s angle, the p-polarized component has zero reflectance (Rp = 0), so only s-polarized light is reflected."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Who discovered the law connecting the polarizing angle to the perpendicularity of reflected and refracted rays?",
+      "answers": {
+        "a": "Isaac Newton",
+        "b": "Sir David Brewster",
+        "c": "Christiaan Huygens",
+        "d": "Thomas Young"
+      },
+      "explanations": {
+        "a": "Incorrect. Sir David Brewster formulated Brewster’s law relating the polarizing angle and refractive indices.",
+        "b": "Correct! Sir David Brewster formulated Brewster’s law relating the polarizing angle and refractive indices.",
+        "c": "Incorrect. Sir David Brewster formulated Brewster’s law relating the polarizing angle and refractive indices.",
+        "d": "Incorrect. Sir David Brewster formulated Brewster’s law relating the polarizing angle and refractive indices."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "According to Brewster’s Law, what is the relation between Brewster’s angle θB and refractive indices µ1 and µ2?",
+      "answers": {
+        "a": "sin(θB) = µ2 / µ1",
+        "b": "tan(θB) = µ2 / µ1",
+        "c": "cos(θB) = µ1 / µ2",
+        "d": "tan(θB) = µ1 / µ2"
+      },
+      "explanations": {
+        "a": "Incorrect. Brewster’s law states tan(θB) = µ2 / µ1.",
+        "b": "Correct! Brewster’s law states tan(θB) = µ2 / µ1.",
+        "c": "Incorrect. Brewster’s law states tan(θB) = µ2 / µ1.",
+        "d": "Incorrect. Brewster’s law states tan(θB) = µ2 / µ1."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "At Brewster’s angle, what is the angle between the reflected ray and the refracted ray?",
+      "answers": {
+        "a": "0°",
+        "b": "45°",
+        "c": "90°",
+        "d": "180°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster’s angle, θB + r = 90°, making the reflected and refracted rays perpendicular (90°).",
+        "b": "Incorrect. At Brewster’s angle, θB + r = 90°, making the reflected and refracted rays perpendicular (90°).",
+        "c": "Correct! At Brewster’s angle, θB + r = 90°, making the reflected and refracted rays perpendicular (90°).",
+        "d": "Incorrect. At Brewster’s angle, θB + r = 90°, making the reflected and refracted rays perpendicular (90°)."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which polarization component has zero reflection coefficient at Brewster’s angle?",
+      "answers": {
+        "a": "s-polarized (TE)",
+        "b": "p-polarized (TM)",
+        "c": "Both s and p components",
+        "d": "Unpolarized thermal emission"
+      },
+      "explanations": {
+        "a": "Incorrect. Only the p-polarized component (electric field in the plane of incidence) vanishes at Brewster’s angle.",
+        "b": "Correct! Only the p-polarized component (electric field in the plane of incidence) vanishes at Brewster’s angle.",
+        "c": "Incorrect. Only the p-polarized component (electric field in the plane of incidence) vanishes at Brewster’s angle.",
+        "d": "Incorrect. Only the p-polarized component (electric field in the plane of incidence) vanishes at Brewster’s angle."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Snell’s Law for refraction between two media of refractive indices µ1 and µ2 is:",
+      "answers": {
+        "a": "µ1 cos θ1 = µ2 cos θ2",
+        "b": "µ1 tan θ1 = µ2 tan θ2",
+        "c": "µ1 sin θ1 = µ2 sin θ2",
+        "d": "µ1 / sin θ1 = µ2 / sin θ2"
+      },
+      "explanations": {
+        "a": "Incorrect. Snell’s law states µ1 sin θ1 = µ2 sin θ2.",
+        "b": "Incorrect. Snell’s law states µ1 sin θ1 = µ2 sin θ2.",
+        "c": "Correct! Snell’s law states µ1 sin θ1 = µ2 sin θ2.",
+        "d": "Incorrect. Snell’s law states µ1 sin θ1 = µ2 sin θ2."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Does Brewster’s angle depend on the wavelength of monochromatic light (assuming constant refractive index)?",
+      "answers": {
+        "a": "Yes, it is directly proportional to wavelength.",
+        "b": "No, it depends only on the refractive indices of the two media (and only indirectly via dispersion).",
+        "c": "Yes, red light has zero Brewster’s angle.",
+        "d": "It depends only on beam intensity."
+      },
+      "explanations": {
+        "a": "Incorrect. Brewster’s equation tan(θB) = µ2 / µ1 depends strictly on the refractive index ratio.",
+        "b": "Correct! Brewster’s equation tan(θB) = µ2 / µ1 depends strictly on the refractive index ratio.",
+        "c": "Incorrect. Brewster’s equation tan(θB) = µ2 / µ1 depends strictly on the refractive index ratio.",
+        "d": "Incorrect. Brewster’s equation tan(θB) = µ2 / µ1 depends strictly on the refractive index ratio."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is the physical state of the refracted (transmitted) ray when unpolarized light strikes glass at Brewster’s angle?",
+      "answers": {
+        "a": "Completely unpolarized",
+        "b": "Partially polarized",
+        "c": "Completely extinguished",
+        "d": "Circularly polarized"
+      },
+      "explanations": {
+        "a": "Incorrect. Because all of the p-component and part of the s-component are transmitted, the refracted beam is partially polarized.",
+        "b": "Correct! Because all of the p-component and part of the s-component are transmitted, the refracted beam is partially polarized.",
+        "c": "Incorrect. Because all of the p-component and part of the s-component are transmitted, the refracted beam is partially polarized.",
+        "d": "Incorrect. Because all of the p-component and part of the s-component are transmitted, the refracted beam is partially polarized."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What law governs the transmitted intensity when linearly polarized light passes through a second rotatable polarizer (analyzer)?",
+      "answers": {
+        "a": "Snell’s Law",
+        "b": "Malus’s Law",
+        "c": "Ohm’s Law",
+        "d": "Stefan-Boltzmann Law"
+      },
+      "explanations": {
+        "a": "Incorrect. Malus’s Law gives transmitted intensity I = I0 cos²(θ) as a function of analyzer angle θ.",
+        "b": "Correct! Malus’s Law gives transmitted intensity I = I0 cos²(θ) as a function of analyzer angle θ.",
+        "c": "Incorrect. Malus’s Law gives transmitted intensity I = I0 cos²(θ) as a function of analyzer angle θ.",
+        "d": "Incorrect. Malus’s Law gives transmitted intensity I = I0 cos²(θ) as a function of analyzer angle θ."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In the p/s polarization convention, what does \"p\" stand for?",
+      "answers": {
+        "a": "Perpendicular to the surface",
+        "b": "Parallel to the plane of incidence",
+        "c": "Partial absorption",
+        "d": "Phase-shifted"
+      },
+      "explanations": {
+        "a": "Incorrect. \"p\" stands for parallel: the electric field lies parallel to the plane of incidence.",
+        "b": "Correct! \"p\" stands for parallel: the electric field lies parallel to the plane of incidence.",
+        "c": "Incorrect. \"p\" stands for parallel: the electric field lies parallel to the plane of incidence.",
+        "d": "Incorrect. \"p\" stands for parallel: the electric field lies parallel to the plane of incidence."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In the p/s polarization convention, what does \"s\" (from German \"senkrecht\") mean?",
+      "answers": {
+        "a": "Parallel to the plane of incidence",
+        "b": "Perpendicular to the plane of incidence",
+        "c": "Scattered randomly",
+        "d": "Spherical"
+      },
+      "explanations": {
+        "a": "Incorrect. \"s\" (senkrecht) indicates the electric field oscillates perpendicular to the plane of incidence.",
+        "b": "Correct! \"s\" (senkrecht) indicates the electric field oscillates perpendicular to the plane of incidence.",
+        "c": "Incorrect. \"s\" (senkrecht) indicates the electric field oscillates perpendicular to the plane of incidence.",
+        "d": "Incorrect. \"s\" (senkrecht) indicates the electric field oscillates perpendicular to the plane of incidence."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What is the \"plane of incidence\"?",
+      "answers": {
+        "a": "The plane parallel to the reflecting glass surface.",
+        "b": "The plane containing the incident ray, the reflected ray, and the surface normal.",
+        "c": "Any plane perpendicular to the laser bench.",
+        "d": "The focal plane of a convex lens."
+      },
+      "explanations": {
+        "a": "Incorrect. The plane of incidence is spanned by the incident ray and the normal to the interface at the point of incidence.",
+        "b": "Correct! The plane of incidence is spanned by the incident ray and the normal to the interface at the point of incidence.",
+        "c": "Incorrect. The plane of incidence is spanned by the incident ray and the normal to the interface at the point of incidence.",
+        "d": "Incorrect. The plane of incidence is spanned by the incident ray and the normal to the interface at the point of incidence."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "If unpolarized light of intensity I0 passes through an ideal linear polarizer, what is the emerging intensity?",
+      "answers": {
+        "a": "I0",
+        "b": "I0 / 2",
+        "c": "I0 / 4",
+        "d": "0"
+      },
+      "explanations": {
+        "a": "Incorrect. An ideal polarizer transmits half (50%) of incident unpolarized light intensity, I0 / 2.",
+        "b": "Correct! An ideal polarizer transmits half (50%) of incident unpolarized light intensity, I0 / 2.",
+        "c": "Incorrect. An ideal polarizer transmits half (50%) of incident unpolarized light intensity, I0 / 2.",
+        "d": "Incorrect. An ideal polarizer transmits half (50%) of incident unpolarized light intensity, I0 / 2."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Why do polarized sunglasses reduce glare from horizontal water or road surfaces?",
+      "answers": {
+        "a": "They absorb all blue wavelengths.",
+        "b": "Glare reflected near Brewster’s angle is predominantly horizontally (s) polarized, which vertical polarizers block.",
+        "c": "They increase the refractive index of air.",
+        "d": "They rotate the sun’s angle of incidence."
+      },
+      "explanations": {
+        "a": "Incorrect. Reflected glare from horizontal dielectric surfaces is strongly horizontally polarized; vertically oriented polarizer lenses block it.",
+        "b": "Correct! Reflected glare from horizontal dielectric surfaces is strongly horizontally polarized; vertically oriented polarizer lenses block it.",
+        "c": "Incorrect. Reflected glare from horizontal dielectric surfaces is strongly horizontally polarized; vertically oriented polarizer lenses block it.",
+        "d": "Incorrect. Reflected glare from horizontal dielectric surfaces is strongly horizontally polarized; vertically oriented polarizer lenses block it."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In laser cavities (such as He-Ne lasers), why are Brewster windows placed at the ends of the gas discharge tube?",
+      "answers": {
+        "a": "To maximize reflection loss for all polarizations.",
+        "b": "To provide zero reflection loss for p-polarized light, producing a linearly polarized laser output.",
+        "c": "To convert red light into ultraviolet light.",
+        "d": "To cool down the mirror coatings."
+      },
+      "explanations": {
+        "a": "Incorrect. Brewster windows transmit p-polarized light with virtually zero reflection loss, enforcing single linear polarization.",
+        "b": "Correct! Brewster windows transmit p-polarized light with virtually zero reflection loss, enforcing single linear polarization.",
+        "c": "Incorrect. Brewster windows transmit p-polarized light with virtually zero reflection loss, enforcing single linear polarization.",
+        "d": "Incorrect. Brewster windows transmit p-polarized light with virtually zero reflection loss, enforcing single linear polarization."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "When light enters an optically denser medium (µ2 > µ1), how does the refracted ray bend?",
+      "answers": {
+        "a": "Away from the normal",
+        "b": "Toward the normal",
+        "c": "It reflects 180° backwards",
+        "d": "It does not change direction at any angle"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell’s law µ1 sin θ1 = µ2 sin θ2, when µ2 > µ1 we have θ2 < θ1, so the ray bends toward the normal.",
+        "b": "Correct! By Snell’s law µ1 sin θ1 = µ2 sin θ2, when µ2 > µ1 we have θ2 < θ1, so the ray bends toward the normal.",
+        "c": "Incorrect. By Snell’s law µ1 sin θ1 = µ2 sin θ2, when µ2 > µ1 we have θ2 < θ1, so the ray bends toward the normal.",
+        "d": "Incorrect. By Snell’s law µ1 sin θ1 = µ2 sin θ2, when µ2 > µ1 we have θ2 < θ1, so the ray bends toward the normal."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What happens to the speed of light when it enters glass (µ = 1.50) from vacuum (µ = 1.00)?",
+      "answers": {
+        "a": "It increases by a factor of 1.5.",
+        "b": "It decreases by a factor of 1.5.",
+        "c": "It remains 3 × 10^8 m/s.",
+        "d": "It drops to zero."
+      },
+      "explanations": {
+        "a": "Incorrect. Phase speed in a medium is v = c / µ, so speed decreases by a factor of 1.50.",
+        "b": "Correct! Phase speed in a medium is v = c / µ, so speed decreases by a factor of 1.50.",
+        "c": "Incorrect. Phase speed in a medium is v = c / µ, so speed decreases by a factor of 1.50.",
+        "d": "Incorrect. Phase speed in a medium is v = c / µ, so speed decreases by a factor of 1.50."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which quantity remains unchanged when monochromatic light refracts from air into glass?",
+      "answers": {
+        "a": "Wavelength",
+        "b": "Speed",
+        "c": "Frequency",
+        "d": "Angle relative to the normal"
+      },
+      "explanations": {
+        "a": "Incorrect. Frequency is set by the light source and stays constant across boundaries; speed and wavelength scale by 1/µ.",
+        "b": "Incorrect. Frequency is set by the light source and stays constant across boundaries; speed and wavelength scale by 1/µ.",
+        "c": "Correct! Frequency is set by the light source and stays constant across boundaries; speed and wavelength scale by 1/µ.",
+        "d": "Incorrect. Frequency is set by the light source and stays constant across boundaries; speed and wavelength scale by 1/µ."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "At normal incidence (θ1 = 0°) on a glass plate, what is the angle of refraction θ2?",
+      "answers": {
+        "a": "0°",
+        "b": "45°",
+        "c": "56.3°",
+        "d": "90°"
+      },
+      "explanations": {
+        "a": "Correct! By Snell’s law, sin θ2 = (µ1/µ2) sin 0° = 0, so θ2 = 0°.",
+        "b": "Incorrect. By Snell’s law, sin θ2 = (µ1/µ2) sin 0° = 0, so θ2 = 0°.",
+        "c": "Incorrect. By Snell’s law, sin θ2 = (µ1/µ2) sin 0° = 0, so θ2 = 0°.",
+        "d": "Incorrect. By Snell’s law, sin θ2 = (µ1/µ2) sin 0° = 0, so θ2 = 0°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "For light traveling from air (µ1 = 1) to glass (µ2 > 1), can total internal reflection occur?",
+      "answers": {
+        "a": "Yes, above 42°.",
+        "b": "No, total internal reflection only occurs when traveling from a denser to a rarer medium.",
+        "c": "Yes, at Brewster’s angle.",
+        "d": "Only for p-polarized light."
+      },
+      "explanations": {
+        "a": "Incorrect. Total internal reflection requires µ1 > µ2 (denser to rarer medium).",
+        "b": "Correct! Total internal reflection requires µ1 > µ2 (denser to rarer medium).",
+        "c": "Incorrect. Total internal reflection requires µ1 > µ2 (denser to rarer medium).",
+        "d": "Incorrect. Total internal reflection requires µ1 > µ2 (denser to rarer medium)."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What instrument is used in the Brewster’s angle apparatus to precisely read rotation angles?",
+      "answers": {
+        "a": "Vernier caliper",
+        "b": "360° circular protractor / goniometer scale",
+        "c": "Barometer",
+        "d": "Spherometer"
+      },
+      "explanations": {
+        "a": "Incorrect. A circular 360° protractor / goniometer stage measures the plate’s rotation angle relative to the beam.",
+        "b": "Correct! A circular 360° protractor / goniometer stage measures the plate’s rotation angle relative to the beam.",
+        "c": "Incorrect. A circular 360° protractor / goniometer stage measures the plate’s rotation angle relative to the beam.",
+        "d": "Incorrect. A circular 360° protractor / goniometer stage measures the plate’s rotation angle relative to the beam."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In the optical bench setup, which component isolates the p-polarized component before the beam hits the sample?",
+      "answers": {
+        "a": "Detector",
+        "b": "Polariser",
+        "c": "Current Output Unit",
+        "d": "Emitter power cord"
+      },
+      "explanations": {
+        "a": "Incorrect. The Polariser prepares a linearly polarized incident beam before incidence on the dielectric sample.",
+        "b": "Correct! The Polariser prepares a linearly polarized incident beam before incidence on the dielectric sample.",
+        "c": "Incorrect. The Polariser prepares a linearly polarized incident beam before incidence on the dielectric sample.",
+        "d": "Incorrect. The Polariser prepares a linearly polarized incident beam before incidence on the dielectric sample."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "At grazing incidence (θ1 → 90°) on a transparent glass plate, the Fresnel reflectance Rp approaches:",
+      "answers": {
+        "a": "0",
+        "b": "0.25",
+        "c": "0.50",
+        "d": "1.00"
+      },
+      "explanations": {
+        "a": "Incorrect. As θ1 → 90° (cos θ1 → 0), both Rp and Rs approach 1.00 (near-total grazing reflection).",
+        "b": "Incorrect. As θ1 → 90° (cos θ1 → 0), both Rp and Rs approach 1.00 (near-total grazing reflection).",
+        "c": "Incorrect. As θ1 → 90° (cos θ1 → 0), both Rp and Rs approach 1.00 (near-total grazing reflection).",
+        "d": "Correct! As θ1 → 90° (cos θ1 → 0), both Rp and Rs approach 1.00 (near-total grazing reflection)."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Which Fresnel reflectance increases monotonically from θ1 = 0° to θ1 = 90° without dropping to zero?",
+      "answers": {
+        "a": "Rp (p-polarized)",
+        "b": "Rs (s-polarized)",
+        "c": "Both Rp and Rs",
+        "d": "Neither Rp nor Rs"
+      },
+      "explanations": {
+        "a": "Incorrect. s-polarized reflectance Rs rises smoothly from normal incidence to 1 at grazing incidence.",
+        "b": "Correct! s-polarized reflectance Rs rises smoothly from normal incidence to 1 at grazing incidence.",
+        "c": "Incorrect. s-polarized reflectance Rs rises smoothly from normal incidence to 1 at grazing incidence.",
+        "d": "Incorrect. s-polarized reflectance Rs rises smoothly from normal incidence to 1 at grazing incidence."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Why do oscillating electric dipoles in the dielectric emit zero reflected p-polarized light at Brewster’s angle?",
+      "answers": {
+        "a": "Electrons stop moving inside the dielectric.",
+        "b": "The dipole oscillation axis aligns parallel to the reflected ray direction, where dipole radiation intensity is zero.",
+        "c": "Magnetic fields cancel the electric charges.",
+        "d": "The dielectric becomes opaque at 58°."
+      },
+      "explanations": {
+        "a": "Incorrect. An accelerating dipole radiates transverse waves; zero power is radiated along its own oscillation axis.",
+        "b": "Correct! An accelerating dipole radiates transverse waves; zero power is radiated along its own oscillation axis.",
+        "c": "Incorrect. An accelerating dipole radiates transverse waves; zero power is radiated along its own oscillation axis.",
+        "d": "Incorrect. An accelerating dipole radiates transverse waves; zero power is radiated along its own oscillation axis."
+      },
+      "correctAnswer": "b",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "If two ideal polarizers have their transmission axes oriented at 90° (crossed), what fraction of incident light passes through the pair?",
+      "answers": {
+        "a": "100%",
+        "b": "50%",
+        "c": "25%",
+        "d": "0%"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus’s law, cos²(90°) = 0, so crossed ideal polarizers transmit zero light.",
+        "b": "Incorrect. By Malus’s law, cos²(90°) = 0, so crossed ideal polarizers transmit zero light.",
+        "c": "Incorrect. By Malus’s law, cos²(90°) = 0, so crossed ideal polarizers transmit zero light.",
+        "d": "Correct! By Malus’s law, cos²(90°) = 0, so crossed ideal polarizers transmit zero light."
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.33 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "48.86°",
+        "b": "56.76°",
+        "c": "44.56°",
+        "d": "53.06°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.33) ≈ 53.06°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.33) ≈ 53.06°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.33) ≈ 53.06°.",
+        "d": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.33) ≈ 53.06°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.36 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "49.47°",
+        "b": "53.67°",
+        "c": "57.37°",
+        "d": "45.17°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.36) ≈ 53.67°.",
+        "b": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.36) ≈ 53.67°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.36) ≈ 53.67°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.36) ≈ 53.67°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.38 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "49.87°",
+        "b": "54.07°",
+        "c": "57.77°",
+        "d": "45.57°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.38) ≈ 54.07°.",
+        "b": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.38) ≈ 54.07°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.38) ≈ 54.07°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.38) ≈ 54.07°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.40 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "50.26°",
+        "b": "54.46°",
+        "c": "58.16°",
+        "d": "45.96°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.40) ≈ 54.46°.",
+        "b": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.40) ≈ 54.46°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.40) ≈ 54.46°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.40) ≈ 54.46°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.42 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "54.85°",
+        "b": "50.65°",
+        "c": "58.55°",
+        "d": "46.35°"
+      },
+      "explanations": {
+        "a": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.42) ≈ 54.85°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.42) ≈ 54.85°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.42) ≈ 54.85°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.42) ≈ 54.85°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.44 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "55.22°",
+        "b": "51.02°",
+        "c": "58.92°",
+        "d": "46.72°"
+      },
+      "explanations": {
+        "a": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.44) ≈ 55.22°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.44) ≈ 55.22°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.44) ≈ 55.22°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.44) ≈ 55.22°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.46 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "55.59°",
+        "b": "51.39°",
+        "c": "59.29°",
+        "d": "47.09°"
+      },
+      "explanations": {
+        "a": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.46) ≈ 55.59°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.46) ≈ 55.59°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.46) ≈ 55.59°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.46) ≈ 55.59°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.48 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "55.95°",
+        "b": "51.75°",
+        "c": "59.65°",
+        "d": "47.45°"
+      },
+      "explanations": {
+        "a": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.48) ≈ 55.95°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.48) ≈ 55.95°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.48) ≈ 55.95°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.48) ≈ 55.95°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.50 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "52.11°",
+        "b": "60.01°",
+        "c": "47.81°",
+        "d": "56.31°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.50) ≈ 56.31°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.50) ≈ 56.31°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.50) ≈ 56.31°.",
+        "d": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.50) ≈ 56.31°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.52 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "52.46°",
+        "b": "60.36°",
+        "c": "48.16°",
+        "d": "56.66°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.52) ≈ 56.66°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.52) ≈ 56.66°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.52) ≈ 56.66°.",
+        "d": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.52) ≈ 56.66°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.54 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "52.8°",
+        "b": "60.7°",
+        "c": "57°",
+        "d": "48.5°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.54) ≈ 57.00°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.54) ≈ 57.00°.",
+        "c": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.54) ≈ 57.00°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.54) ≈ 57.00°."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.56 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "53.14°",
+        "b": "57.34°",
+        "c": "61.04°",
+        "d": "48.84°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.56) ≈ 57.34°.",
+        "b": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.56) ≈ 57.34°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.56) ≈ 57.34°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.56) ≈ 57.34°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.58 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "53.47°",
+        "b": "57.67°",
+        "c": "61.37°",
+        "d": "49.17°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.58) ≈ 57.67°.",
+        "b": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.58) ≈ 57.67°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.58) ≈ 57.67°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.58) ≈ 57.67°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.60 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "57.99°",
+        "b": "53.79°",
+        "c": "61.69°",
+        "d": "49.49°"
+      },
+      "explanations": {
+        "a": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.60) ≈ 57.99°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.60) ≈ 57.99°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.60) ≈ 57.99°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.60) ≈ 57.99°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.62 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "54.11°",
+        "b": "62.01°",
+        "c": "49.81°",
+        "d": "58.31°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.62) ≈ 58.31°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.62) ≈ 58.31°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.62) ≈ 58.31°.",
+        "d": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.62) ≈ 58.31°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.65 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "58.78°",
+        "b": "54.58°",
+        "c": "62.48°",
+        "d": "50.28°"
+      },
+      "explanations": {
+        "a": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.65) ≈ 58.78°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.65) ≈ 58.78°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.65) ≈ 58.78°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.65) ≈ 58.78°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.70 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "55.33°",
+        "b": "63.23°",
+        "c": "51.03°",
+        "d": "59.53°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.70) ≈ 59.53°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.70) ≈ 59.53°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.70) ≈ 59.53°.",
+        "d": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.70) ≈ 59.53°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.73 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "59.97°",
+        "b": "55.77°",
+        "c": "63.67°",
+        "d": "51.47°"
+      },
+      "explanations": {
+        "a": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.73) ≈ 59.97°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.73) ≈ 59.97°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.73) ≈ 59.97°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.73) ≈ 59.97°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.76 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "60.4°",
+        "b": "56.2°",
+        "c": "64.1°",
+        "d": "51.9°"
+      },
+      "explanations": {
+        "a": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.76) ≈ 60.40°.",
+        "b": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.76) ≈ 60.40°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.76) ≈ 60.40°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.76) ≈ 60.40°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A transparent optical medium has refractive index µ2 = 1.80 in air (µ1 = 1.00). What is its Brewster's angle θB?",
+      "answers": {
+        "a": "56.75°",
+        "b": "60.95°",
+        "c": "64.65°",
+        "d": "52.45°"
+      },
+      "explanations": {
+        "a": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.80) ≈ 60.95°.",
+        "b": "Correct! Using θB = tan^-1(µ2 / µ1) = tan^-1(1.80) ≈ 60.95°.",
+        "c": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.80) ≈ 60.95°.",
+        "d": "Incorrect. Using θB = tan^-1(µ2 / µ1) = tan^-1(1.80) ≈ 60.95°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 50.0°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.01",
+        "b": "1.4",
+        "c": "0.85",
+        "d": "1.19"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(50.0°) ≈ 1.19.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(50.0°) ≈ 1.19.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(50.0°) ≈ 1.19.",
+        "d": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(50.0°) ≈ 1.19."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 51.5°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.26",
+        "b": "1.08",
+        "c": "1.47",
+        "d": "0.92"
+      },
+      "explanations": {
+        "a": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(51.5°) ≈ 1.26.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(51.5°) ≈ 1.26.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(51.5°) ≈ 1.26.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(51.5°) ≈ 1.26."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 52.0°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.28",
+        "b": "1.1",
+        "c": "1.49",
+        "d": "0.94"
+      },
+      "explanations": {
+        "a": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(52.0°) ≈ 1.28.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(52.0°) ≈ 1.28.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(52.0°) ≈ 1.28.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(52.0°) ≈ 1.28."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 53.0°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.33",
+        "b": "1.15",
+        "c": "1.54",
+        "d": "0.99"
+      },
+      "explanations": {
+        "a": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(53.0°) ≈ 1.33.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(53.0°) ≈ 1.33.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(53.0°) ≈ 1.33.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(53.0°) ≈ 1.33."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 53.5°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.17",
+        "b": "1.35",
+        "c": "1.56",
+        "d": "1.01"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(53.5°) ≈ 1.35.",
+        "b": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(53.5°) ≈ 1.35.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(53.5°) ≈ 1.35.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(53.5°) ≈ 1.35."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 54.0°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.2",
+        "b": "1.38",
+        "c": "1.59",
+        "d": "1.04"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(54.0°) ≈ 1.38.",
+        "b": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(54.0°) ≈ 1.38.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(54.0°) ≈ 1.38.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(54.0°) ≈ 1.38."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 54.5°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.22",
+        "b": "1.4",
+        "c": "1.61",
+        "d": "1.06"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(54.5°) ≈ 1.40.",
+        "b": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(54.5°) ≈ 1.40.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(54.5°) ≈ 1.40.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(54.5°) ≈ 1.40."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 55.0°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.25",
+        "b": "1.43",
+        "c": "1.64",
+        "d": "1.09"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(55.0°) ≈ 1.43.",
+        "b": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(55.0°) ≈ 1.43.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(55.0°) ≈ 1.43.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(55.0°) ≈ 1.43."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 55.5°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.28",
+        "b": "1.67",
+        "c": "1.46",
+        "d": "1.12"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(55.5°) ≈ 1.46.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(55.5°) ≈ 1.46.",
+        "c": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(55.5°) ≈ 1.46.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(55.5°) ≈ 1.46."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 56.0°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.3",
+        "b": "1.69",
+        "c": "1.48",
+        "d": "1.14"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(56.0°) ≈ 1.48.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(56.0°) ≈ 1.48.",
+        "c": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(56.0°) ≈ 1.48.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(56.0°) ≈ 1.48."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 56.5°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.33",
+        "b": "1.72",
+        "c": "1.51",
+        "d": "1.17"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(56.5°) ≈ 1.51.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(56.5°) ≈ 1.51.",
+        "c": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(56.5°) ≈ 1.51.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(56.5°) ≈ 1.51."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 57.0°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.36",
+        "b": "1.75",
+        "c": "1.54",
+        "d": "1.2"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(57.0°) ≈ 1.54.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(57.0°) ≈ 1.54.",
+        "c": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(57.0°) ≈ 1.54.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(57.0°) ≈ 1.54."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 57.5°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.39",
+        "b": "1.78",
+        "c": "1.23",
+        "d": "1.57"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(57.5°) ≈ 1.57.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(57.5°) ≈ 1.57.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(57.5°) ≈ 1.57.",
+        "d": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(57.5°) ≈ 1.57."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 58.0°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.42",
+        "b": "1.81",
+        "c": "1.26",
+        "d": "1.6"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(58.0°) ≈ 1.60.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(58.0°) ≈ 1.60.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(58.0°) ≈ 1.60.",
+        "d": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(58.0°) ≈ 1.60."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 58.5°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.45",
+        "b": "1.84",
+        "c": "1.29",
+        "d": "1.63"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(58.5°) ≈ 1.63.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(58.5°) ≈ 1.63.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(58.5°) ≈ 1.63.",
+        "d": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(58.5°) ≈ 1.63."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 59.0°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.66",
+        "b": "1.48",
+        "c": "1.87",
+        "d": "1.32"
+      },
+      "explanations": {
+        "a": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(59.0°) ≈ 1.66.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(59.0°) ≈ 1.66.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(59.0°) ≈ 1.66.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(59.0°) ≈ 1.66."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 60.0°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.73",
+        "b": "1.55",
+        "c": "1.94",
+        "d": "1.39"
+      },
+      "explanations": {
+        "a": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(60.0°) ≈ 1.73.",
+        "b": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(60.0°) ≈ 1.73.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(60.0°) ≈ 1.73.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(60.0°) ≈ 1.73."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the polarizing (Brewster's) angle for a dielectric plate in air (µ1 = 1.00) is θB = 61.0°, what is the refractive index µ2 of the plate?",
+      "answers": {
+        "a": "1.62",
+        "b": "1.8",
+        "c": "2.01",
+        "d": "1.46"
+      },
+      "explanations": {
+        "a": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(61.0°) ≈ 1.80.",
+        "b": "Correct! Using Brewster's equation µ2 = µ1 tan(θB) = tan(61.0°) ≈ 1.80.",
+        "c": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(61.0°) ≈ 1.80.",
+        "d": "Incorrect. Using Brewster's equation µ2 = µ1 tan(θB) = tan(61.0°) ≈ 1.80."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 52.4° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "44.1°",
+        "b": "32.6°",
+        "c": "37.6°",
+        "d": "49.6°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 52.4° = 37.6°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 52.4° = 37.6°.",
+        "c": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 52.4° = 37.6°.",
+        "d": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 52.4° = 37.6°."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 53.1° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "43.4°",
+        "b": "31.9°",
+        "c": "48.9°",
+        "d": "36.9°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 53.1° = 36.9°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 53.1° = 36.9°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 53.1° = 36.9°.",
+        "d": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 53.1° = 36.9°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 53.8° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "36.2°",
+        "b": "42.7°",
+        "c": "31.2°",
+        "d": "48.2°"
+      },
+      "explanations": {
+        "a": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 53.8° = 36.2°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 53.8° = 36.2°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 53.8° = 36.2°.",
+        "d": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 53.8° = 36.2°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 54.2° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "35.8°",
+        "b": "42.3°",
+        "c": "30.8°",
+        "d": "47.8°"
+      },
+      "explanations": {
+        "a": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 54.2° = 35.8°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 54.2° = 35.8°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 54.2° = 35.8°.",
+        "d": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 54.2° = 35.8°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 54.9° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "41.6°",
+        "b": "35.1°",
+        "c": "30.1°",
+        "d": "47.1°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 54.9° = 35.1°.",
+        "b": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 54.9° = 35.1°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 54.9° = 35.1°.",
+        "d": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 54.9° = 35.1°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 55.2° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "41.3°",
+        "b": "29.8°",
+        "c": "34.8°",
+        "d": "46.8°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 55.2° = 34.8°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 55.2° = 34.8°.",
+        "c": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 55.2° = 34.8°.",
+        "d": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 55.2° = 34.8°."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 55.8° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "34.2°",
+        "b": "40.7°",
+        "c": "29.2°",
+        "d": "46.2°"
+      },
+      "explanations": {
+        "a": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 55.8° = 34.2°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 55.8° = 34.2°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 55.8° = 34.2°.",
+        "d": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 55.8° = 34.2°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 56.3° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "40.2°",
+        "b": "28.7°",
+        "c": "45.7°",
+        "d": "33.7°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 56.3° = 33.7°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 56.3° = 33.7°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 56.3° = 33.7°.",
+        "d": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 56.3° = 33.7°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 56.7° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "39.8°",
+        "b": "28.3°",
+        "c": "45.3°",
+        "d": "33.3°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 56.7° = 33.3°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 56.7° = 33.3°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 56.7° = 33.3°.",
+        "d": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 56.7° = 33.3°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 57.1° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "39.4°",
+        "b": "27.9°",
+        "c": "44.9°",
+        "d": "32.9°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 57.1° = 32.9°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 57.1° = 32.9°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 57.1° = 32.9°.",
+        "d": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 57.1° = 32.9°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 57.5° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "39°",
+        "b": "27.5°",
+        "c": "44.5°",
+        "d": "32.5°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 57.5° = 32.5°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 57.5° = 32.5°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 57.5° = 32.5°.",
+        "d": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 57.5° = 32.5°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 58.1° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "38.4°",
+        "b": "31.9°",
+        "c": "26.9°",
+        "d": "43.9°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 58.1° = 31.9°.",
+        "b": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 58.1° = 31.9°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 58.1° = 31.9°.",
+        "d": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 58.1° = 31.9°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 58.6° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "31.4°",
+        "b": "37.9°",
+        "c": "26.4°",
+        "d": "43.4°"
+      },
+      "explanations": {
+        "a": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 58.6° = 31.4°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 58.6° = 31.4°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 58.6° = 31.4°.",
+        "d": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 58.6° = 31.4°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 59.2° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "37.3°",
+        "b": "25.8°",
+        "c": "30.8°",
+        "d": "42.8°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 59.2° = 30.8°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 59.2° = 30.8°.",
+        "c": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 59.2° = 30.8°.",
+        "d": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 59.2° = 30.8°."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 60.5° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "36°",
+        "b": "29.5°",
+        "c": "24.5°",
+        "d": "41.5°"
+      },
+      "explanations": {
+        "a": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 60.5° = 29.5°.",
+        "b": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 60.5° = 29.5°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 60.5° = 29.5°.",
+        "d": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 60.5° = 29.5°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Light is incident at Brewster's angle θB = 61.8° on a transparent slab. What is the angle of refraction r inside the slab?",
+      "answers": {
+        "a": "28.2°",
+        "b": "34.7°",
+        "c": "23.2°",
+        "d": "40.2°"
+      },
+      "explanations": {
+        "a": "Correct! At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 61.8° = 28.2°.",
+        "b": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 61.8° = 28.2°.",
+        "c": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 61.8° = 28.2°.",
+        "d": "Incorrect. At Brewster's angle, reflected and refracted rays are perpendicular, so r = 90° − 61.8° = 28.2°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Plane-polarized light of intensity 10 mW passes through an analyzer rotated by 0° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "10 mW",
+        "b": "11.8 mW",
+        "c": "8.5 mW",
+        "d": "13.6 mW"
+      },
+      "explanations": {
+        "a": "Correct! By Malus's Law, I = I0 cos²(0°) = 10 × cos²(0°) = 10.00 mW.",
+        "b": "Incorrect. By Malus's Law, I = I0 cos²(0°) = 10 × cos²(0°) = 10.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(0°) = 10 × cos²(0°) = 10.00 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(0°) = 10 × cos²(0°) = 10.00 mW."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 10 mW passes through an analyzer rotated by 30° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "7.5 mW",
+        "b": "9.3 mW",
+        "c": "6 mW",
+        "d": "11.1 mW"
+      },
+      "explanations": {
+        "a": "Correct! By Malus's Law, I = I0 cos²(30°) = 10 × cos²(30°) = 7.50 mW.",
+        "b": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 10 × cos²(30°) = 7.50 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 10 × cos²(30°) = 7.50 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 10 × cos²(30°) = 7.50 mW."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 10 mW passes through an analyzer rotated by 45° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "6.8 mW",
+        "b": "3.5 mW",
+        "c": "8.6 mW",
+        "d": "5 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 10 × cos²(45°) = 5.00 mW.",
+        "b": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 10 × cos²(45°) = 5.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 10 × cos²(45°) = 5.00 mW.",
+        "d": "Correct! By Malus's Law, I = I0 cos²(45°) = 10 × cos²(45°) = 5.00 mW."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 10 mW passes through an analyzer rotated by 60° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "4.3 mW",
+        "b": "1 mW",
+        "c": "2.5 mW",
+        "d": "6.1 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 10 × cos²(60°) = 2.50 mW.",
+        "b": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 10 × cos²(60°) = 2.50 mW.",
+        "c": "Correct! By Malus's Law, I = I0 cos²(60°) = 10 × cos²(60°) = 2.50 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 10 × cos²(60°) = 2.50 mW."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 20 mW passes through an analyzer rotated by 30° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "16.8 mW",
+        "b": "13.5 mW",
+        "c": "18.6 mW",
+        "d": "15 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 20 × cos²(30°) = 15.00 mW.",
+        "b": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 20 × cos²(30°) = 15.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 20 × cos²(30°) = 15.00 mW.",
+        "d": "Correct! By Malus's Law, I = I0 cos²(30°) = 20 × cos²(30°) = 15.00 mW."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 20 mW passes through an analyzer rotated by 45° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "11.8 mW",
+        "b": "10 mW",
+        "c": "8.5 mW",
+        "d": "13.6 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 20 × cos²(45°) = 10.00 mW.",
+        "b": "Correct! By Malus's Law, I = I0 cos²(45°) = 20 × cos²(45°) = 10.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 20 × cos²(45°) = 10.00 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 20 × cos²(45°) = 10.00 mW."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 20 mW passes through an analyzer rotated by 60° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "6.8 mW",
+        "b": "3.5 mW",
+        "c": "8.6 mW",
+        "d": "5 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 20 × cos²(60°) = 5.00 mW.",
+        "b": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 20 × cos²(60°) = 5.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 20 × cos²(60°) = 5.00 mW.",
+        "d": "Correct! By Malus's Law, I = I0 cos²(60°) = 20 × cos²(60°) = 5.00 mW."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 12 mW passes through an analyzer rotated by 45° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "7.8 mW",
+        "b": "6 mW",
+        "c": "4.5 mW",
+        "d": "9.6 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 12 × cos²(45°) = 6.00 mW.",
+        "b": "Correct! By Malus's Law, I = I0 cos²(45°) = 12 × cos²(45°) = 6.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 12 × cos²(45°) = 6.00 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 12 × cos²(45°) = 6.00 mW."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 16 mW passes through an analyzer rotated by 30° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "13.8 mW",
+        "b": "12 mW",
+        "c": "10.5 mW",
+        "d": "15.6 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 16 × cos²(30°) = 12.00 mW.",
+        "b": "Correct! By Malus's Law, I = I0 cos²(30°) = 16 × cos²(30°) = 12.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 16 × cos²(30°) = 12.00 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 16 × cos²(30°) = 12.00 mW."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 16 mW passes through an analyzer rotated by 60° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "5.8 mW",
+        "b": "4 mW",
+        "c": "2.5 mW",
+        "d": "7.6 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 16 × cos²(60°) = 4.00 mW.",
+        "b": "Correct! By Malus's Law, I = I0 cos²(60°) = 16 × cos²(60°) = 4.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 16 × cos²(60°) = 4.00 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 16 × cos²(60°) = 4.00 mW."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 8 mW passes through an analyzer rotated by 45° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "4 mW",
+        "b": "5.8 mW",
+        "c": "2.5 mW",
+        "d": "7.6 mW"
+      },
+      "explanations": {
+        "a": "Correct! By Malus's Law, I = I0 cos²(45°) = 8 × cos²(45°) = 4.00 mW.",
+        "b": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 8 × cos²(45°) = 4.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 8 × cos²(45°) = 4.00 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 8 × cos²(45°) = 4.00 mW."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 24 mW passes through an analyzer rotated by 60° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "7.8 mW",
+        "b": "6 mW",
+        "c": "4.5 mW",
+        "d": "9.6 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 24 × cos²(60°) = 6.00 mW.",
+        "b": "Correct! By Malus's Law, I = I0 cos²(60°) = 24 × cos²(60°) = 6.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 24 × cos²(60°) = 6.00 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 24 × cos²(60°) = 6.00 mW."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 40 mW passes through an analyzer rotated by 30° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "31.8 mW",
+        "b": "30 mW",
+        "c": "28.5 mW",
+        "d": "33.6 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 40 × cos²(30°) = 30.00 mW.",
+        "b": "Correct! By Malus's Law, I = I0 cos²(30°) = 40 × cos²(30°) = 30.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 40 × cos²(30°) = 30.00 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 40 × cos²(30°) = 30.00 mW."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 40 mW passes through an analyzer rotated by 45° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "21.8 mW",
+        "b": "20 mW",
+        "c": "18.5 mW",
+        "d": "23.6 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 40 × cos²(45°) = 20.00 mW.",
+        "b": "Correct! By Malus's Law, I = I0 cos²(45°) = 40 × cos²(45°) = 20.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 40 × cos²(45°) = 20.00 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(45°) = 40 × cos²(45°) = 20.00 mW."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 40 mW passes through an analyzer rotated by 60° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "11.8 mW",
+        "b": "10 mW",
+        "c": "8.5 mW",
+        "d": "13.6 mW"
+      },
+      "explanations": {
+        "a": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 40 × cos²(60°) = 10.00 mW.",
+        "b": "Correct! By Malus's Law, I = I0 cos²(60°) = 40 × cos²(60°) = 10.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 40 × cos²(60°) = 10.00 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(60°) = 40 × cos²(60°) = 10.00 mW."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Plane-polarized light of intensity 100 mW passes through an analyzer rotated by 30° from the polarization axis. By Malus's Law, what is the transmitted intensity?",
+      "answers": {
+        "a": "75 mW",
+        "b": "76.8 mW",
+        "c": "73.5 mW",
+        "d": "78.6 mW"
+      },
+      "explanations": {
+        "a": "Correct! By Malus's Law, I = I0 cos²(30°) = 100 × cos²(30°) = 75.00 mW.",
+        "b": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 100 × cos²(30°) = 75.00 mW.",
+        "c": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 100 × cos²(30°) = 75.00 mW.",
+        "d": "Incorrect. By Malus's Law, I = I0 cos²(30°) = 100 × cos²(30°) = 75.00 mW."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    }
+  ]
+}

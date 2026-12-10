@@ -1,0 +1,1705 @@
+{
+  "version": 2,
+  "questions": [
+    {
+      "question": "Which 5 apparatus components are placed onto the optical table before starting the Brewster’s angle experiment?",
+      "answers": {
+        "a": "Material Holder, Polariser, Detector, Current Output Unit, Emitter",
+        "b": "Battery, Ammeter, Voltmeter, Rheostat, Diode",
+        "c": "Prism, Convex Lens, Tuning Fork, Barometer, Mirror",
+        "d": "Oscilloscope, Function Generator, Inductor, Capacitor, Resistor"
+      },
+      "explanations": {
+        "a": "Correct! The simulation bench uses Material Holder, Polariser, Detector, Current Output Unit, and Emitter.",
+        "b": "Incorrect. The simulation bench uses Material Holder, Polariser, Detector, Current Output Unit, and Emitter.",
+        "c": "Incorrect. The simulation bench uses Material Holder, Polariser, Detector, Current Output Unit, and Emitter.",
+        "d": "Incorrect. The simulation bench uses Material Holder, Polariser, Detector, Current Output Unit, and Emitter."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In the assembled optical bench, which two instruments are connected directly by a black coaxial cable?",
+      "answers": {
+        "a": "Emitter and Material Holder",
+        "b": "Detector and Current Output Unit",
+        "c": "Polariser and Emitter",
+        "d": "Protractor and Polariser"
+      },
+      "explanations": {
+        "a": "Incorrect. The Detector feeds its electrical photocurrent signal via cable into the Current Output Unit.",
+        "b": "Correct! The Detector feeds its electrical photocurrent signal via cable into the Current Output Unit.",
+        "c": "Incorrect. The Detector feeds its electrical photocurrent signal via cable into the Current Output Unit.",
+        "d": "Incorrect. The Detector feeds its electrical photocurrent signal via cable into the Current Output Unit."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What does the magnified 360° circular scale at the top-center of the simulation display?",
+      "answers": {
+        "a": "Wavelength of the emitter in nanometers",
+        "b": "Rotation angle of the sample plate mounted on the Material Holder",
+        "c": "Ambient room temperature in Kelvin",
+        "d": "Power supply voltage in Volts"
+      },
+      "explanations": {
+        "a": "Incorrect. The magnified 360° protractor tracks the angular rotation of the sample plate.",
+        "b": "Correct! The magnified 360° protractor tracks the angular rotation of the sample plate.",
+        "c": "Incorrect. The magnified 360° protractor tracks the angular rotation of the sample plate.",
+        "d": "Incorrect. The magnified 360° protractor tracks the angular rotation of the sample plate."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In the simulation, what happens to the Current Output Unit display when \"SWITCH ON LIGHT\" is clicked?",
+      "answers": {
+        "a": "Its 7-segment display illuminates with the detector current reading.",
+        "b": "All instruments return to the upper rack.",
+        "c": "The sample material automatically switches to Flint Glass.",
+        "d": "The protractor disappears."
+      },
+      "explanations": {
+        "a": "Correct! Switching on the light energizes the emitter and activates the live 7-segment detector current readout.",
+        "b": "Incorrect. Switching on the light energizes the emitter and activates the live 7-segment detector current readout.",
+        "c": "Incorrect. Switching on the light energizes the emitter and activates the live 7-segment detector current readout.",
+        "d": "Incorrect. Switching on the light energizes the emitter and activates the live 7-segment detector current readout."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Why are both \"Side View\" and \"Top View\" provided in the VARIABLES panel?",
+      "answers": {
+        "a": "To change the refractive index of air",
+        "b": "To inspect the optical bench alignment from both elevation and bird’s-eye perspectives",
+        "c": "To turn off the polariser",
+        "d": "To double the laser wavelength"
+      },
+      "explanations": {
+        "a": "Incorrect. Side View shows the bench profile and height alignment; Top View shows the optical breadboard mounting holes and horizontal ray geometry.",
+        "b": "Correct! Side View shows the bench profile and height alignment; Top View shows the optical breadboard mounting holes and horizontal ray geometry.",
+        "c": "Incorrect. Side View shows the bench profile and height alignment; Top View shows the optical breadboard mounting holes and horizontal ray geometry.",
+        "d": "Incorrect. Side View shows the bench profile and height alignment; Top View shows the optical breadboard mounting holes and horizontal ray geometry."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "For Topaz (µ2 = 1.607) in Air (µ1 = 1), what does the Current Output Unit read at θ = 0°?",
+      "answers": {
+        "a": "01.0000",
+        "b": "07.5532",
+        "c": "09.2719",
+        "d": "10.9945"
+      },
+      "explanations": {
+        "a": "Incorrect. At normal incidence (0°), the Topaz-in-Air detector current is 10.9945 mA.",
+        "b": "Incorrect. At normal incidence (0°), the Topaz-in-Air detector current is 10.9945 mA.",
+        "c": "Incorrect. At normal incidence (0°), the Topaz-in-Air detector current is 10.9945 mA.",
+        "d": "Correct! At normal incidence (0°), the Topaz-in-Air detector current is 10.9945 mA."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "For Topaz (µ2 = 1.607) in Air (µ1 = 1), at which plate angle does the Current Output Unit reach its minimum 01.0000?",
+      "answers": {
+        "a": "30.0°",
+        "b": "45.0°",
+        "c": "58.1°",
+        "d": "80.0°"
+      },
+      "explanations": {
+        "a": "Incorrect. Brewster’s angle for Topaz in Air is tan^-1(1.607) ≈ 58.11°, giving minimum current 01.0000 at 58.1°.",
+        "b": "Incorrect. Brewster’s angle for Topaz in Air is tan^-1(1.607) ≈ 58.11°, giving minimum current 01.0000 at 58.1°.",
+        "c": "Correct! Brewster’s angle for Topaz in Air is tan^-1(1.607) ≈ 58.11°, giving minimum current 01.0000 at 58.1°.",
+        "d": "Incorrect. Brewster’s angle for Topaz in Air is tan^-1(1.607) ≈ 58.11°, giving minimum current 01.0000 at 58.1°."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Why does the Current Output Unit show the same minimum reading at both +58.1° and −58.1° for Topaz in Air?",
+      "answers": {
+        "a": "Because incidence angle depends only on the magnitude |θ| relative to the surface normal.",
+        "b": "Because the emitter shuts off at negative angles.",
+        "c": "Because the medium becomes Helium at negative angles.",
+        "d": "Because the detector stops working below 0°."
+      },
+      "explanations": {
+        "a": "Correct! Tilting the plate clockwise (+θ) or counter-clockwise (−θ) yields identical |θ| with respect to the incident beam.",
+        "b": "Incorrect. Tilting the plate clockwise (+θ) or counter-clockwise (−θ) yields identical |θ| with respect to the incident beam.",
+        "c": "Incorrect. Tilting the plate clockwise (+θ) or counter-clockwise (−θ) yields identical |θ| with respect to the incident beam.",
+        "d": "Incorrect. Tilting the plate clockwise (+θ) or counter-clockwise (−θ) yields identical |θ| with respect to the incident beam."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Comparing the three available sample materials in Air (µ1 = 1), arrange them in ascending order of Brewster’s angle:",
+      "answers": {
+        "a": "Topaz < Flint Glass < Crown Glass",
+        "b": "Crown Glass < Flint Glass < Topaz",
+        "c": "Flint Glass < Crown Glass < Topaz",
+        "d": "All three have the identical Brewster’s angle"
+      },
+      "explanations": {
+        "a": "Incorrect. Since µ(Crown Glass)=1.52 < µ(Flint Glass)=1.57 < µ(Topaz)=1.607, θB increases in the same order: 56.66° < 57.51° < 58.11°.",
+        "b": "Correct! Since µ(Crown Glass)=1.52 < µ(Flint Glass)=1.57 < µ(Topaz)=1.607, θB increases in the same order: 56.66° < 57.51° < 58.11°.",
+        "c": "Incorrect. Since µ(Crown Glass)=1.52 < µ(Flint Glass)=1.57 < µ(Topaz)=1.607, θB increases in the same order: 56.66° < 57.51° < 58.11°.",
+        "d": "Incorrect. Since µ(Crown Glass)=1.52 < µ(Flint Glass)=1.57 < µ(Topaz)=1.607, θB increases in the same order: 56.66° < 57.51° < 58.11°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "When the glass plate is rotated to Brewster’s angle while Laser Rays are ON, what visual cue confirms Brewster’s condition?",
+      "answers": {
+        "a": "The reflected p-polarized ray vanishes and a 90° right-angle marker appears between reflected and refracted directions.",
+        "b": "The incident beam turns blue.",
+        "c": "The refracted ray disappears.",
+        "d": "The emitter moves off the table."
+      },
+      "explanations": {
+        "a": "Correct! At Brewster’s angle, p-polarized reflection drops to zero and the reflected and refracted rays are orthogonal (90°).",
+        "b": "Incorrect. At Brewster’s angle, p-polarized reflection drops to zero and the reflected and refracted rays are orthogonal (90°).",
+        "c": "Incorrect. At Brewster’s angle, p-polarized reflection drops to zero and the reflected and refracted rays are orthogonal (90°).",
+        "d": "Incorrect. At Brewster’s angle, p-polarized reflection drops to zero and the reflected and refracted rays are orthogonal (90°)."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What happens when you click \"Reset\" in the simulation?",
+      "answers": {
+        "a": "Only the slider resets to 0° while instruments stay on the bench.",
+        "b": "All 5 instruments return to the top rack, light turns off, controls disable, and defaults restore.",
+        "c": "Only the medium changes to Carbon Dioxide.",
+        "d": "The browser closes the tab."
+      },
+      "explanations": {
+        "a": "Incorrect. Reset clears the bench back to its initial unassembled state with default selections.",
+        "b": "Correct! Reset clears the bench back to its initial unassembled state with default selections.",
+        "c": "Incorrect. Reset clears the bench back to its initial unassembled state with default selections.",
+        "d": "Incorrect. Reset clears the bench back to its initial unassembled state with default selections."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which surrounding medium in the dropdown has the highest refractive index?",
+      "answers": {
+        "a": "Air (µ = 1)",
+        "b": "Helium (µ = 1.000036)",
+        "c": "Hydrogen (µ = 1.000132)",
+        "d": "Carbon Dioxide (µ = 1.00045)"
+      },
+      "explanations": {
+        "a": "Incorrect. Among the four gas media, Carbon Dioxide has the highest refractive index (µ = 1.00045).",
+        "b": "Incorrect. Among the four gas media, Carbon Dioxide has the highest refractive index (µ = 1.00045).",
+        "c": "Incorrect. Among the four gas media, Carbon Dioxide has the highest refractive index (µ = 1.00045).",
+        "d": "Correct! Among the four gas media, Carbon Dioxide has the highest refractive index (µ = 1.00045)."
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "If you change the surrounding medium from Air (µ = 1) to Carbon Dioxide (µ = 1.00045) for the same glass plate, how does θB change?",
+      "answers": {
+        "a": "It decreases very slightly because µ2 / µ1 decreases slightly.",
+        "b": "It increases to 85°.",
+        "c": "It drops to 0°.",
+        "d": "It doubles."
+      },
+      "explanations": {
+        "a": "Correct! Increasing µ1 slightly lowers the ratio µ2 / µ1, causing a tiny decrease (~0.01°–0.02°) in θB.",
+        "b": "Incorrect. Increasing µ1 slightly lowers the ratio µ2 / µ1, causing a tiny decrease (~0.01°–0.02°) in θB.",
+        "c": "Incorrect. Increasing µ1 slightly lowers the ratio µ2 / µ1, causing a tiny decrease (~0.01°–0.02°) in θB.",
+        "d": "Incorrect. Increasing µ1 slightly lowers the ratio µ2 / µ1, causing a tiny decrease (~0.01°–0.02°) in θB."
+      },
+      "correctAnswer": "a",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "Why do the Current Output Unit readings rise again when rotating past 58.1° toward 80° for Topaz in Air?",
+      "answers": {
+        "a": "Because away from θB, the reflected and refracted rays are no longer perpendicular, so p-polarized reflectance Rp > 0.",
+        "b": "Because Topaz melts at high angles.",
+        "c": "Because the polariser rotates to 90° automatically.",
+        "d": "Because the light source changes to ultraviolet."
+      },
+      "explanations": {
+        "a": "Correct! Minimum reflection occurs strictly at θB; moving toward either 0° or 90° increases p-polarized reflection.",
+        "b": "Incorrect. Minimum reflection occurs strictly at θB; moving toward either 0° or 90° increases p-polarized reflection.",
+        "c": "Incorrect. Minimum reflection occurs strictly at θB; moving toward either 0° or 90° increases p-polarized reflection.",
+        "d": "Incorrect. Minimum reflection occurs strictly at θB; moving toward either 0° or 90° increases p-polarized reflection."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "At 80° plate rotation in Air, which material gives a higher detector current reading: Crown Glass (µ = 1.52) or Topaz (µ = 1.607)?",
+      "answers": {
+        "a": "Crown Glass (08.0199 mA)",
+        "b": "Topaz (07.5532 mA)",
+        "c": "Both give 01.0000 mA",
+        "d": "Both give 00.0000 mA"
+      },
+      "explanations": {
+        "a": "Correct! At 80°, Crown Glass is farther from its θB (56.66°) than Topaz is from its θB (58.11°), producing 08.0199 mA vs 07.5532 mA.",
+        "b": "Incorrect. At 80°, Crown Glass is farther from its θB (56.66°) than Topaz is from its θB (58.11°), producing 08.0199 mA vs 07.5532 mA.",
+        "c": "Incorrect. At 80°, Crown Glass is farther from its θB (56.66°) than Topaz is from its θB (58.11°), producing 08.0199 mA vs 07.5532 mA.",
+        "d": "Incorrect. At 80°, Crown Glass is farther from its θB (56.66°) than Topaz is from its θB (58.11°), producing 08.0199 mA vs 07.5532 mA."
+      },
+      "correctAnswer": "a",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "What happens if the Polariser is removed or replaced with an s-polarized (90°) beam at Brewster’s angle?",
+      "answers": {
+        "a": "The reflected intensity stays significantly above zero because Rs > 0 at θB.",
+        "b": "The reflected intensity still drops to zero.",
+        "c": "Snell’s law stops holding.",
+        "d": "The refracted ray travels backwards."
+      },
+      "explanations": {
+        "a": "Correct! Only p-polarized light vanishes at Brewster’s angle; s-polarized reflection Rs remains non-zero.",
+        "b": "Incorrect. Only p-polarized light vanishes at Brewster’s angle; s-polarized reflection Rs remains non-zero.",
+        "c": "Incorrect. Only p-polarized light vanishes at Brewster’s angle; s-polarized reflection Rs remains non-zero.",
+        "d": "Incorrect. Only p-polarized light vanishes at Brewster’s angle; s-polarized reflection Rs remains non-zero."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is the advantage of using a 0.1° step adjustment near the minimum current?",
+      "answers": {
+        "a": "It allows pinpointing θB accurately since the dip around minimum is smooth.",
+        "b": "It changes the material from Topaz to Crown Glass.",
+        "c": "It turns off the BNC cable.",
+        "d": "It prevents refraction."
+      },
+      "explanations": {
+        "a": "Correct! Fine 0.1° steps near the bottom of the dip curve accurately locate the minimum current angle θB.",
+        "b": "Incorrect. Fine 0.1° steps near the bottom of the dip curve accurately locate the minimum current angle θB.",
+        "c": "Incorrect. Fine 0.1° steps near the bottom of the dip curve accurately locate the minimum current angle θB.",
+        "d": "Incorrect. Fine 0.1° steps near the bottom of the dip curve accurately locate the minimum current angle θB."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Why must all 5 instruments be placed on the bench before the VARIABLES controls unlock?",
+      "answers": {
+        "a": "To ensure a complete physical light path and measurement circuit (Emitter → Polariser → Sample → Detector → Current Unit).",
+        "b": "Because the Current Output Unit needs AC mains from the Material Holder.",
+        "c": "Because Topaz is opaque until placed.",
+        "d": "It is purely decorative."
+      },
+      "explanations": {
+        "a": "Correct! Every optical and electrical link in the experiment must be assembled on the bench before taking valid measurements.",
+        "b": "Incorrect. Every optical and electrical link in the experiment must be assembled on the bench before taking valid measurements.",
+        "c": "Incorrect. Every optical and electrical link in the experiment must be assembled on the bench before taking valid measurements.",
+        "d": "Incorrect. Every optical and electrical link in the experiment must be assembled on the bench before taking valid measurements."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "If a student records a reading of θB = 56.66° in Air, which material from the simulation matches this result?",
+      "answers": {
+        "a": "Topaz (µ = 1.607)",
+        "b": "Crown Glass (µ = 1.52)",
+        "c": "Flint Glass (µ = 1.57)",
+        "d": "Carbon Dioxide (µ = 1.00045)"
+      },
+      "explanations": {
+        "a": "Incorrect. tan(56.66°) ≈ 1.520, which matches Crown Glass.",
+        "b": "Correct! tan(56.66°) ≈ 1.520, which matches Crown Glass.",
+        "c": "Incorrect. tan(56.66°) ≈ 1.520, which matches Crown Glass.",
+        "d": "Incorrect. tan(56.66°) ≈ 1.520, which matches Crown Glass."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If a student records a reading of θB = 57.51° in Air, which material from the simulation matches this result?",
+      "answers": {
+        "a": "Topaz (µ = 1.607)",
+        "b": "Crown Glass (µ = 1.52)",
+        "c": "Flint Glass (µ = 1.57)",
+        "d": "Helium (µ = 1.000036)"
+      },
+      "explanations": {
+        "a": "Incorrect. tan(57.51°) ≈ 1.570, which matches Flint Glass.",
+        "b": "Incorrect. tan(57.51°) ≈ 1.570, which matches Flint Glass.",
+        "c": "Correct! tan(57.51°) ≈ 1.570, which matches Flint Glass.",
+        "d": "Incorrect. tan(57.51°) ≈ 1.570, which matches Flint Glass."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation plot of Detector Current vs. Plate Angle, what shape is observed around Brewster’s angle?",
+      "answers": {
+        "a": "A straight horizontal line",
+        "b": "A smooth dip (valley) reaching minimum 01.0000 mA at ±θB",
+        "c": "A sharp peak reaching maximum at θB",
+        "d": "Random noise with no trend"
+      },
+      "explanations": {
+        "a": "Incorrect. Reflected p-polarized intensity drops smoothly to a distinct minimum at Brewster’s angle and rises on both sides.",
+        "b": "Correct! Reflected p-polarized intensity drops smoothly to a distinct minimum at Brewster’s angle and rises on both sides.",
+        "c": "Incorrect. Reflected p-polarized intensity drops smoothly to a distinct minimum at Brewster’s angle and rises on both sides.",
+        "d": "Incorrect. Reflected p-polarized intensity drops smoothly to a distinct minimum at Brewster’s angle and rises on both sides."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "If a student measures θB = 58.5° instead of the theoretical 58.11° for Topaz (µ = 1.607), what is the calculated refractive index µ2 = tan(58.5°)?",
+      "answers": {
+        "a": "1.52",
+        "b": "1.57",
+        "c": "1.63",
+        "d": "1.75"
+      },
+      "explanations": {
+        "a": "Incorrect. tan(58.5°) ≈ 1.6319 ≈ 1.63.",
+        "b": "Incorrect. tan(58.5°) ≈ 1.6319 ≈ 1.63.",
+        "c": "Correct! tan(58.5°) ≈ 1.6319 ≈ 1.63.",
+        "d": "Incorrect. tan(58.5°) ≈ 1.6319 ≈ 1.63."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If a student obtains an experimental µ2 = 1.55 for Crown Glass (theoretical 1.52), what is the percentage error?",
+      "answers": {
+        "a": "0.50%",
+        "b": "1.97%",
+        "c": "5.20%",
+        "d": "10.0%"
+      },
+      "explanations": {
+        "a": "Incorrect. Percentage error = |1.55 − 1.52| / 1.52 × 100% ≈ 1.97%.",
+        "b": "Correct! Percentage error = |1.55 − 1.52| / 1.52 × 100% ≈ 1.97%.",
+        "c": "Incorrect. Percentage error = |1.55 − 1.52| / 1.52 × 100% ≈ 1.97%.",
+        "d": "Incorrect. Percentage error = |1.55 − 1.52| / 1.52 × 100% ≈ 1.97%."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What does checking the \"Show Result\" box do after assembling the bench?",
+      "answers": {
+        "a": "Displays Brewster’s angle θB = tan^-1(µ2/µ1) and refractive index µ2 = µ1 tan(θB) for the selected medium and material.",
+        "b": "Resets the recorded observations table.",
+        "c": "Switches the canvas to Top View.",
+        "d": "Disables the light source."
+      },
+      "explanations": {
+        "a": "Correct! Checking \"Show Result\" reveals the exact computed Brewster’s angle and refractive index verification.",
+        "b": "Incorrect. Checking \"Show Result\" reveals the exact computed Brewster’s angle and refractive index verification.",
+        "c": "Incorrect. Checking \"Show Result\" reveals the exact computed Brewster’s angle and refractive index verification.",
+        "d": "Incorrect. Checking \"Show Result\" reveals the exact computed Brewster’s angle and refractive index verification."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which angle range does the \"Rotate Glass Plate\" slider span in the simulation?",
+      "answers": {
+        "a": "0° to 45°",
+        "b": "0° to 360°",
+        "c": "−90° to +90°",
+        "d": "−180° to +180°"
+      },
+      "explanations": {
+        "a": "Incorrect. The Rotate Glass Plate slider spans −90° to +90° in 0.1° increments.",
+        "b": "Incorrect. The Rotate Glass Plate slider spans −90° to +90° in 0.1° increments.",
+        "c": "Correct! The Rotate Glass Plate slider spans −90° to +90° in 0.1° increments.",
+        "d": "Incorrect. The Rotate Glass Plate slider spans −90° to +90° in 0.1° increments."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "At plate angle 0°, what is the angle between the incident ray and the refracted ray?",
+      "answers": {
+        "a": "0° (undeviated straight through)",
+        "b": "45°",
+        "c": "58.1°",
+        "d": "90°"
+      },
+      "explanations": {
+        "a": "Correct! At normal incidence (0°), sin θ2 = 0, so the refracted ray continues straight through undeviated.",
+        "b": "Incorrect. At normal incidence (0°), sin θ2 = 0, so the refracted ray continues straight through undeviated.",
+        "c": "Incorrect. At normal incidence (0°), sin θ2 = 0, so the refracted ray continues straight through undeviated.",
+        "d": "Incorrect. At normal incidence (0°), sin θ2 = 0, so the refracted ray continues straight through undeviated."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "When light travels into Crown Glass (µ = 1.52) at Brewster’s angle (56.66°), what is the refracted angle θr?",
+      "answers": {
+        "a": "33.34°",
+        "b": "45.00°",
+        "c": "56.66°",
+        "d": "90.00°"
+      },
+      "explanations": {
+        "a": "Correct! At Brewster’s angle, θr = 90° − 56.66° = 33.34°.",
+        "b": "Incorrect. At Brewster’s angle, θr = 90° − 56.66° = 33.34°.",
+        "c": "Incorrect. At Brewster’s angle, θr = 90° − 56.66° = 33.34°.",
+        "d": "Incorrect. At Brewster’s angle, θr = 90° − 56.66° = 33.34°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "When light travels into Flint Glass (µ = 1.57) at Brewster’s angle (57.51°), what is the refracted angle θr?",
+      "answers": {
+        "a": "32.49°",
+        "b": "42.49°",
+        "c": "57.51°",
+        "d": "90.00°"
+      },
+      "explanations": {
+        "a": "Correct! At Brewster’s angle, θr = 90° − 57.51° = 32.49°.",
+        "b": "Incorrect. At Brewster’s angle, θr = 90° − 57.51° = 32.49°.",
+        "c": "Incorrect. At Brewster’s angle, θr = 90° − 57.51° = 32.49°.",
+        "d": "Incorrect. At Brewster’s angle, θr = 90° − 57.51° = 32.49°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "When light travels into Topaz (µ = 1.607) at Brewster’s angle (58.11°), what is the refracted angle θr?",
+      "answers": {
+        "a": "31.89°",
+        "b": "41.89°",
+        "c": "58.11°",
+        "d": "90.00°"
+      },
+      "explanations": {
+        "a": "Correct! At Brewster’s angle, θr = 90° − 58.11° = 31.89°.",
+        "b": "Incorrect. At Brewster’s angle, θr = 90° − 58.11° = 31.89°.",
+        "c": "Incorrect. At Brewster’s angle, θr = 90° − 58.11° = 31.89°.",
+        "d": "Incorrect. At Brewster’s angle, θr = 90° − 58.11° = 31.89°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is the sum of the angle of incidence and angle of refraction (θB + θr) observed at minimum detector current?",
+      "answers": {
+        "a": "45°",
+        "b": "60°",
+        "c": "90°",
+        "d": "180°"
+      },
+      "explanations": {
+        "a": "Incorrect. Brewster’s law requires θB + θr = 90° when reflected and refracted rays are orthogonal.",
+        "b": "Incorrect. Brewster’s law requires θB + θr = 90° when reflected and refracted rays are orthogonal.",
+        "c": "Correct! Brewster’s law requires θB + θr = 90° when reflected and refracted rays are orthogonal.",
+        "d": "Incorrect. Brewster’s law requires θB + θr = 90° when reflected and refracted rays are orthogonal."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to -70.0°?",
+      "answers": {
+        "a": "5.15 mA",
+        "b": "3.7 mA",
+        "c": "2.88 mA",
+        "d": "6.61 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-70.0| − 58.11)² / 450)) ≈ 3.70 mA.",
+        "b": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-70.0| − 58.11)² / 450)) ≈ 3.70 mA.",
+        "c": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-70.0| − 58.11)² / 450)) ≈ 3.70 mA.",
+        "d": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-70.0| − 58.11)² / 450)) ≈ 3.70 mA."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to -58.1°?",
+      "answers": {
+        "a": "2.45 mA",
+        "b": "2.92 mA",
+        "c": "1 mA",
+        "d": "3.91 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-58.1| − 58.11)² / 450)) ≈ 1.00 mA.",
+        "b": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-58.1| − 58.11)² / 450)) ≈ 1.00 mA.",
+        "c": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-58.1| − 58.11)² / 450)) ≈ 1.00 mA.",
+        "d": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-58.1| − 58.11)² / 450)) ≈ 1.00 mA."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to -45.0°?",
+      "answers": {
+        "a": "5.62 mA",
+        "b": "3.35 mA",
+        "c": "4.17 mA",
+        "d": "7.08 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-45.0| − 58.11)² / 450)) ≈ 4.17 mA.",
+        "b": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-45.0| − 58.11)² / 450)) ≈ 4.17 mA.",
+        "c": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-45.0| − 58.11)² / 450)) ≈ 4.17 mA.",
+        "d": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-45.0| − 58.11)² / 450)) ≈ 4.17 mA."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to -30.0°?",
+      "answers": {
+        "a": "10.72 mA",
+        "b": "9.27 mA",
+        "c": "8.45 mA",
+        "d": "12.18 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-30.0| − 58.11)² / 450)) ≈ 9.27 mA.",
+        "b": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-30.0| − 58.11)² / 450)) ≈ 9.27 mA.",
+        "c": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-30.0| − 58.11)² / 450)) ≈ 9.27 mA.",
+        "d": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-30.0| − 58.11)² / 450)) ≈ 9.27 mA."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to -15.0°?",
+      "answers": {
+        "a": "10.84 mA",
+        "b": "12.29 mA",
+        "c": "10.02 mA",
+        "d": "13.75 mA"
+      },
+      "explanations": {
+        "a": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-15.0| − 58.11)² / 450)) ≈ 10.84 mA.",
+        "b": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-15.0| − 58.11)² / 450)) ≈ 10.84 mA.",
+        "c": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-15.0| − 58.11)² / 450)) ≈ 10.84 mA.",
+        "d": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|-15.0| − 58.11)² / 450)) ≈ 10.84 mA."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 0.0°?",
+      "answers": {
+        "a": "10.99 mA",
+        "b": "12.44 mA",
+        "c": "10.17 mA",
+        "d": "13.9 mA"
+      },
+      "explanations": {
+        "a": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|0.0| − 58.11)² / 450)) ≈ 10.99 mA.",
+        "b": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|0.0| − 58.11)² / 450)) ≈ 10.99 mA.",
+        "c": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|0.0| − 58.11)² / 450)) ≈ 10.99 mA.",
+        "d": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|0.0| − 58.11)² / 450)) ≈ 10.99 mA."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 15.0°?",
+      "answers": {
+        "a": "12.29 mA",
+        "b": "10.02 mA",
+        "c": "13.75 mA",
+        "d": "10.84 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|15.0| − 58.11)² / 450)) ≈ 10.84 mA.",
+        "b": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|15.0| − 58.11)² / 450)) ≈ 10.84 mA.",
+        "c": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|15.0| − 58.11)² / 450)) ≈ 10.84 mA.",
+        "d": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|15.0| − 58.11)² / 450)) ≈ 10.84 mA."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 30.0°?",
+      "answers": {
+        "a": "9.27 mA",
+        "b": "10.72 mA",
+        "c": "8.45 mA",
+        "d": "12.18 mA"
+      },
+      "explanations": {
+        "a": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|30.0| − 58.11)² / 450)) ≈ 9.27 mA.",
+        "b": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|30.0| − 58.11)² / 450)) ≈ 9.27 mA.",
+        "c": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|30.0| − 58.11)² / 450)) ≈ 9.27 mA.",
+        "d": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|30.0| − 58.11)² / 450)) ≈ 9.27 mA."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 45.0°?",
+      "answers": {
+        "a": "5.62 mA",
+        "b": "4.17 mA",
+        "c": "3.35 mA",
+        "d": "7.08 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|45.0| − 58.11)² / 450)) ≈ 4.17 mA.",
+        "b": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|45.0| − 58.11)² / 450)) ≈ 4.17 mA.",
+        "c": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|45.0| − 58.11)² / 450)) ≈ 4.17 mA.",
+        "d": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|45.0| − 58.11)² / 450)) ≈ 4.17 mA."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 56.7°?",
+      "answers": {
+        "a": "2.49 mA",
+        "b": "1.04 mA",
+        "c": "0.22 mA",
+        "d": "3.95 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|56.7| − 58.11)² / 450)) ≈ 1.04 mA.",
+        "b": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|56.7| − 58.11)² / 450)) ≈ 1.04 mA.",
+        "c": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|56.7| − 58.11)² / 450)) ≈ 1.04 mA.",
+        "d": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|56.7| − 58.11)² / 450)) ≈ 1.04 mA."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 65.0°?",
+      "answers": {
+        "a": "3.45 mA",
+        "b": "1.18 mA",
+        "c": "4.91 mA",
+        "d": "2 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|65.0| − 58.11)² / 450)) ≈ 2.00 mA.",
+        "b": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|65.0| − 58.11)² / 450)) ≈ 2.00 mA.",
+        "c": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|65.0| − 58.11)² / 450)) ≈ 2.00 mA.",
+        "d": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|65.0| − 58.11)² / 450)) ≈ 2.00 mA."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Topaz (µ2 = 1.607) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 80.0°?",
+      "answers": {
+        "a": "9 mA",
+        "b": "6.73 mA",
+        "c": "10.46 mA",
+        "d": "7.55 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|80.0| − 58.11)² / 450)) ≈ 7.55 mA.",
+        "b": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|80.0| − 58.11)² / 450)) ≈ 7.55 mA.",
+        "c": "Incorrect. With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|80.0| − 58.11)² / 450)) ≈ 7.55 mA.",
+        "d": "Correct! With θB = 58.11°, the detector output is I = 1 + 10(1 − exp(−(|80.0| − 58.11)² / 450)) ≈ 7.55 mA."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to -70.0°?",
+      "answers": {
+        "a": "4.27 mA",
+        "b": "5.72 mA",
+        "c": "3.45 mA",
+        "d": "7.18 mA"
+      },
+      "explanations": {
+        "a": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-70.0| − 56.66)² / 450)) ≈ 4.27 mA.",
+        "b": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-70.0| − 56.66)² / 450)) ≈ 4.27 mA.",
+        "c": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-70.0| − 56.66)² / 450)) ≈ 4.27 mA.",
+        "d": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-70.0| − 56.66)² / 450)) ≈ 4.27 mA."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to -58.1°?",
+      "answers": {
+        "a": "2.5 mA",
+        "b": "0.23 mA",
+        "c": "3.96 mA",
+        "d": "1.05 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-58.1| − 56.66)² / 450)) ≈ 1.05 mA.",
+        "b": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-58.1| − 56.66)² / 450)) ≈ 1.05 mA.",
+        "c": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-58.1| − 56.66)² / 450)) ≈ 1.05 mA.",
+        "d": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-58.1| − 56.66)² / 450)) ≈ 1.05 mA."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to -45.0°?",
+      "answers": {
+        "a": "5.06 mA",
+        "b": "3.61 mA",
+        "c": "2.79 mA",
+        "d": "6.52 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-45.0| − 56.66)² / 450)) ≈ 3.61 mA.",
+        "b": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-45.0| − 56.66)² / 450)) ≈ 3.61 mA.",
+        "c": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-45.0| − 56.66)² / 450)) ≈ 3.61 mA.",
+        "d": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-45.0| − 56.66)² / 450)) ≈ 3.61 mA."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to -30.0°?",
+      "answers": {
+        "a": "10.39 mA",
+        "b": "8.12 mA",
+        "c": "8.94 mA",
+        "d": "11.85 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-30.0| − 56.66)² / 450)) ≈ 8.94 mA.",
+        "b": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-30.0| − 56.66)² / 450)) ≈ 8.94 mA.",
+        "c": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-30.0| − 56.66)² / 450)) ≈ 8.94 mA.",
+        "d": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-30.0| − 56.66)² / 450)) ≈ 8.94 mA."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to -15.0°?",
+      "answers": {
+        "a": "12.24 mA",
+        "b": "10.79 mA",
+        "c": "9.97 mA",
+        "d": "13.7 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-15.0| − 56.66)² / 450)) ≈ 10.79 mA.",
+        "b": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-15.0| − 56.66)² / 450)) ≈ 10.79 mA.",
+        "c": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-15.0| − 56.66)² / 450)) ≈ 10.79 mA.",
+        "d": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|-15.0| − 56.66)² / 450)) ≈ 10.79 mA."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 0.0°?",
+      "answers": {
+        "a": "12.44 mA",
+        "b": "10.99 mA",
+        "c": "10.17 mA",
+        "d": "13.9 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|0.0| − 56.66)² / 450)) ≈ 10.99 mA.",
+        "b": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|0.0| − 56.66)² / 450)) ≈ 10.99 mA.",
+        "c": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|0.0| − 56.66)² / 450)) ≈ 10.99 mA.",
+        "d": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|0.0| − 56.66)² / 450)) ≈ 10.99 mA."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 15.0°?",
+      "answers": {
+        "a": "10.79 mA",
+        "b": "12.24 mA",
+        "c": "9.97 mA",
+        "d": "13.7 mA"
+      },
+      "explanations": {
+        "a": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|15.0| − 56.66)² / 450)) ≈ 10.79 mA.",
+        "b": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|15.0| − 56.66)² / 450)) ≈ 10.79 mA.",
+        "c": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|15.0| − 56.66)² / 450)) ≈ 10.79 mA.",
+        "d": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|15.0| − 56.66)² / 450)) ≈ 10.79 mA."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 30.0°?",
+      "answers": {
+        "a": "10.39 mA",
+        "b": "8.94 mA",
+        "c": "8.12 mA",
+        "d": "11.85 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|30.0| − 56.66)² / 450)) ≈ 8.94 mA.",
+        "b": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|30.0| − 56.66)² / 450)) ≈ 8.94 mA.",
+        "c": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|30.0| − 56.66)² / 450)) ≈ 8.94 mA.",
+        "d": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|30.0| − 56.66)² / 450)) ≈ 8.94 mA."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 45.0°?",
+      "answers": {
+        "a": "3.61 mA",
+        "b": "5.06 mA",
+        "c": "2.79 mA",
+        "d": "6.52 mA"
+      },
+      "explanations": {
+        "a": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|45.0| − 56.66)² / 450)) ≈ 3.61 mA.",
+        "b": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|45.0| − 56.66)² / 450)) ≈ 3.61 mA.",
+        "c": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|45.0| − 56.66)² / 450)) ≈ 3.61 mA.",
+        "d": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|45.0| − 56.66)² / 450)) ≈ 3.61 mA."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 56.7°?",
+      "answers": {
+        "a": "2.45 mA",
+        "b": "2.92 mA",
+        "c": "1 mA",
+        "d": "3.91 mA"
+      },
+      "explanations": {
+        "a": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|56.7| − 56.66)² / 450)) ≈ 1.00 mA.",
+        "b": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|56.7| − 56.66)² / 450)) ≈ 1.00 mA.",
+        "c": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|56.7| − 56.66)² / 450)) ≈ 1.00 mA.",
+        "d": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|56.7| − 56.66)² / 450)) ≈ 1.00 mA."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 65.0°?",
+      "answers": {
+        "a": "2.43 mA",
+        "b": "3.88 mA",
+        "c": "1.61 mA",
+        "d": "5.34 mA"
+      },
+      "explanations": {
+        "a": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|65.0| − 56.66)² / 450)) ≈ 2.43 mA.",
+        "b": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|65.0| − 56.66)² / 450)) ≈ 2.43 mA.",
+        "c": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|65.0| − 56.66)² / 450)) ≈ 2.43 mA.",
+        "d": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|65.0| − 56.66)² / 450)) ≈ 2.43 mA."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the simulation using Crown Glass (µ2 = 1.52) in Air (µ1 = 1), what detector current I is measured when the plate is rotated to 80.0°?",
+      "answers": {
+        "a": "8.02 mA",
+        "b": "9.47 mA",
+        "c": "7.2 mA",
+        "d": "10.93 mA"
+      },
+      "explanations": {
+        "a": "Correct! With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|80.0| − 56.66)² / 450)) ≈ 8.02 mA.",
+        "b": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|80.0| − 56.66)² / 450)) ≈ 8.02 mA.",
+        "c": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|80.0| − 56.66)² / 450)) ≈ 8.02 mA.",
+        "d": "Incorrect. With θB = 56.66°, the detector output is I = 1 + 10(1 − exp(−(|80.0| − 56.66)² / 450)) ≈ 8.02 mA."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Topaz (µ2 = 1.607) trial in Air (µ1 = 1), if the plate is set to θ = 20°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "17.49°",
+        "b": "8.19°",
+        "c": "21.69°",
+        "d": "12.29°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(20°) / 1.607) ≈ 12.29°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(20°) / 1.607) ≈ 12.29°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(20°) / 1.607) ≈ 12.29°.",
+        "d": "Correct! By Snell's Law, θr = sin^-1(sin(20°) / 1.607) ≈ 12.29°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Topaz (µ2 = 1.607) trial in Air (µ1 = 1), if the plate is set to θ = 25°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "15.25°",
+        "b": "20.45°",
+        "c": "11.15°",
+        "d": "24.65°"
+      },
+      "explanations": {
+        "a": "Correct! By Snell's Law, θr = sin^-1(sin(25°) / 1.607) ≈ 15.25°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(25°) / 1.607) ≈ 15.25°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(25°) / 1.607) ≈ 15.25°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(25°) / 1.607) ≈ 15.25°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Topaz (µ2 = 1.607) trial in Air (µ1 = 1), if the plate is set to θ = 30°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "23.33°",
+        "b": "18.13°",
+        "c": "14.03°",
+        "d": "27.53°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(30°) / 1.607) ≈ 18.13°.",
+        "b": "Correct! By Snell's Law, θr = sin^-1(sin(30°) / 1.607) ≈ 18.13°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(30°) / 1.607) ≈ 18.13°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(30°) / 1.607) ≈ 18.13°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Topaz (µ2 = 1.607) trial in Air (µ1 = 1), if the plate is set to θ = 35°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "26.11°",
+        "b": "20.91°",
+        "c": "16.81°",
+        "d": "30.31°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(35°) / 1.607) ≈ 20.91°.",
+        "b": "Correct! By Snell's Law, θr = sin^-1(sin(35°) / 1.607) ≈ 20.91°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(35°) / 1.607) ≈ 20.91°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(35°) / 1.607) ≈ 20.91°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Topaz (µ2 = 1.607) trial in Air (µ1 = 1), if the plate is set to θ = 40°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "23.58°",
+        "b": "28.78°",
+        "c": "19.48°",
+        "d": "32.98°"
+      },
+      "explanations": {
+        "a": "Correct! By Snell's Law, θr = sin^-1(sin(40°) / 1.607) ≈ 23.58°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(40°) / 1.607) ≈ 23.58°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(40°) / 1.607) ≈ 23.58°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(40°) / 1.607) ≈ 23.58°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Topaz (µ2 = 1.607) trial in Air (µ1 = 1), if the plate is set to θ = 45°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "31.3°",
+        "b": "26.1°",
+        "c": "22°",
+        "d": "35.5°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(45°) / 1.607) ≈ 26.10°.",
+        "b": "Correct! By Snell's Law, θr = sin^-1(sin(45°) / 1.607) ≈ 26.10°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(45°) / 1.607) ≈ 26.10°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(45°) / 1.607) ≈ 26.10°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Topaz (µ2 = 1.607) trial in Air (µ1 = 1), if the plate is set to θ = 50°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "33.67°",
+        "b": "28.47°",
+        "c": "24.37°",
+        "d": "37.87°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(50°) / 1.607) ≈ 28.47°.",
+        "b": "Correct! By Snell's Law, θr = sin^-1(sin(50°) / 1.607) ≈ 28.47°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(50°) / 1.607) ≈ 28.47°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(50°) / 1.607) ≈ 28.47°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Topaz (µ2 = 1.607) trial in Air (µ1 = 1), if the plate is set to θ = 55°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "35.85°",
+        "b": "26.55°",
+        "c": "30.65°",
+        "d": "40.05°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(55°) / 1.607) ≈ 30.65°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(55°) / 1.607) ≈ 30.65°.",
+        "c": "Correct! By Snell's Law, θr = sin^-1(sin(55°) / 1.607) ≈ 30.65°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(55°) / 1.607) ≈ 30.65°."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Topaz (µ2 = 1.607) trial in Air (µ1 = 1), if the plate is set to θ = 60°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "37.81°",
+        "b": "28.51°",
+        "c": "32.61°",
+        "d": "42.01°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(60°) / 1.607) ≈ 32.61°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(60°) / 1.607) ≈ 32.61°.",
+        "c": "Correct! By Snell's Law, θr = sin^-1(sin(60°) / 1.607) ≈ 32.61°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(60°) / 1.607) ≈ 32.61°."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Topaz (µ2 = 1.607) trial in Air (µ1 = 1), if the plate is set to θ = 65°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "39.53°",
+        "b": "30.23°",
+        "c": "43.73°",
+        "d": "34.33°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(65°) / 1.607) ≈ 34.33°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(65°) / 1.607) ≈ 34.33°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(65°) / 1.607) ≈ 34.33°.",
+        "d": "Correct! By Snell's Law, θr = sin^-1(sin(65°) / 1.607) ≈ 34.33°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Topaz (µ2 = 1.607) trial in Air (µ1 = 1), if the plate is set to θ = 70°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "40.99°",
+        "b": "31.69°",
+        "c": "35.79°",
+        "d": "45.19°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(70°) / 1.607) ≈ 35.79°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(70°) / 1.607) ≈ 35.79°.",
+        "c": "Correct! By Snell's Law, θr = sin^-1(sin(70°) / 1.607) ≈ 35.79°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(70°) / 1.607) ≈ 35.79°."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Crown Glass (µ2 = 1.52) trial in Air (µ1 = 1), if the plate is set to θ = 20°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "18.2°",
+        "b": "8.9°",
+        "c": "22.4°",
+        "d": "13°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(20°) / 1.52) ≈ 13.00°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(20°) / 1.52) ≈ 13.00°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(20°) / 1.52) ≈ 13.00°.",
+        "d": "Correct! By Snell's Law, θr = sin^-1(sin(20°) / 1.52) ≈ 13.00°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Crown Glass (µ2 = 1.52) trial in Air (µ1 = 1), if the plate is set to θ = 25°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "21.34°",
+        "b": "12.04°",
+        "c": "16.14°",
+        "d": "25.54°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(25°) / 1.52) ≈ 16.14°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(25°) / 1.52) ≈ 16.14°.",
+        "c": "Correct! By Snell's Law, θr = sin^-1(sin(25°) / 1.52) ≈ 16.14°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(25°) / 1.52) ≈ 16.14°."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Crown Glass (µ2 = 1.52) trial in Air (µ1 = 1), if the plate is set to θ = 30°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "24.4°",
+        "b": "19.2°",
+        "c": "15.1°",
+        "d": "28.6°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(30°) / 1.52) ≈ 19.20°.",
+        "b": "Correct! By Snell's Law, θr = sin^-1(sin(30°) / 1.52) ≈ 19.20°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(30°) / 1.52) ≈ 19.20°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(30°) / 1.52) ≈ 19.20°."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Crown Glass (µ2 = 1.52) trial in Air (µ1 = 1), if the plate is set to θ = 35°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "27.37°",
+        "b": "18.07°",
+        "c": "31.57°",
+        "d": "22.17°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(35°) / 1.52) ≈ 22.17°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(35°) / 1.52) ≈ 22.17°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(35°) / 1.52) ≈ 22.17°.",
+        "d": "Correct! By Snell's Law, θr = sin^-1(sin(35°) / 1.52) ≈ 22.17°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Crown Glass (µ2 = 1.52) trial in Air (µ1 = 1), if the plate is set to θ = 40°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "30.22°",
+        "b": "20.92°",
+        "c": "34.42°",
+        "d": "25.02°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(40°) / 1.52) ≈ 25.02°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(40°) / 1.52) ≈ 25.02°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(40°) / 1.52) ≈ 25.02°.",
+        "d": "Correct! By Snell's Law, θr = sin^-1(sin(40°) / 1.52) ≈ 25.02°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Crown Glass (µ2 = 1.52) trial in Air (µ1 = 1), if the plate is set to θ = 45°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "32.92°",
+        "b": "23.62°",
+        "c": "27.72°",
+        "d": "37.12°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(45°) / 1.52) ≈ 27.72°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(45°) / 1.52) ≈ 27.72°.",
+        "c": "Correct! By Snell's Law, θr = sin^-1(sin(45°) / 1.52) ≈ 27.72°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(45°) / 1.52) ≈ 27.72°."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Crown Glass (µ2 = 1.52) trial in Air (µ1 = 1), if the plate is set to θ = 50°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "30.26°",
+        "b": "35.46°",
+        "c": "26.16°",
+        "d": "39.66°"
+      },
+      "explanations": {
+        "a": "Correct! By Snell's Law, θr = sin^-1(sin(50°) / 1.52) ≈ 30.26°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(50°) / 1.52) ≈ 30.26°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(50°) / 1.52) ≈ 30.26°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(50°) / 1.52) ≈ 30.26°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Crown Glass (µ2 = 1.52) trial in Air (µ1 = 1), if the plate is set to θ = 55°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "37.81°",
+        "b": "28.51°",
+        "c": "42.01°",
+        "d": "32.61°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(55°) / 1.52) ≈ 32.61°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(55°) / 1.52) ≈ 32.61°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(55°) / 1.52) ≈ 32.61°.",
+        "d": "Correct! By Snell's Law, θr = sin^-1(sin(55°) / 1.52) ≈ 32.61°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Crown Glass (µ2 = 1.52) trial in Air (µ1 = 1), if the plate is set to θ = 60°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "34.73°",
+        "b": "39.93°",
+        "c": "30.63°",
+        "d": "44.13°"
+      },
+      "explanations": {
+        "a": "Correct! By Snell's Law, θr = sin^-1(sin(60°) / 1.52) ≈ 34.73°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(60°) / 1.52) ≈ 34.73°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(60°) / 1.52) ≈ 34.73°.",
+        "d": "Incorrect. By Snell's Law, θr = sin^-1(sin(60°) / 1.52) ≈ 34.73°."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Crown Glass (µ2 = 1.52) trial in Air (µ1 = 1), if the plate is set to θ = 65°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "41.8°",
+        "b": "32.5°",
+        "c": "46°",
+        "d": "36.6°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(65°) / 1.52) ≈ 36.60°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(65°) / 1.52) ≈ 36.60°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(65°) / 1.52) ≈ 36.60°.",
+        "d": "Correct! By Snell's Law, θr = sin^-1(sin(65°) / 1.52) ≈ 36.60°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "During a Crown Glass (µ2 = 1.52) trial in Air (µ1 = 1), if the plate is set to θ = 70°, what is the angle of refraction θr shown in MEASUREMENTS?",
+      "answers": {
+        "a": "43.39°",
+        "b": "34.09°",
+        "c": "47.59°",
+        "d": "38.19°"
+      },
+      "explanations": {
+        "a": "Incorrect. By Snell's Law, θr = sin^-1(sin(70°) / 1.52) ≈ 38.19°.",
+        "b": "Incorrect. By Snell's Law, θr = sin^-1(sin(70°) / 1.52) ≈ 38.19°.",
+        "c": "Incorrect. By Snell's Law, θr = sin^-1(sin(70°) / 1.52) ≈ 38.19°.",
+        "d": "Correct! By Snell's Law, θr = sin^-1(sin(70°) / 1.52) ≈ 38.19°."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 52.5° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.16",
+        "b": "1.46",
+        "c": "1.3",
+        "d": "1.02"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(52.5°) ≈ 1.30.",
+        "b": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(52.5°) ≈ 1.30.",
+        "c": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(52.5°) ≈ 1.30.",
+        "d": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(52.5°) ≈ 1.30."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 53.2° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.2",
+        "b": "1.5",
+        "c": "1.34",
+        "d": "1.06"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(53.2°) ≈ 1.34.",
+        "b": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(53.2°) ≈ 1.34.",
+        "c": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(53.2°) ≈ 1.34.",
+        "d": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(53.2°) ≈ 1.34."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 54.1° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.24",
+        "b": "1.54",
+        "c": "1.1",
+        "d": "1.38"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(54.1°) ≈ 1.38.",
+        "b": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(54.1°) ≈ 1.38.",
+        "c": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(54.1°) ≈ 1.38.",
+        "d": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(54.1°) ≈ 1.38."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 54.8° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.28",
+        "b": "1.58",
+        "c": "1.14",
+        "d": "1.42"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(54.8°) ≈ 1.42.",
+        "b": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(54.8°) ≈ 1.42.",
+        "c": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(54.8°) ≈ 1.42.",
+        "d": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(54.8°) ≈ 1.42."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 55.4° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.31",
+        "b": "1.61",
+        "c": "1.17",
+        "d": "1.45"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(55.4°) ≈ 1.45.",
+        "b": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(55.4°) ≈ 1.45.",
+        "c": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(55.4°) ≈ 1.45.",
+        "d": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(55.4°) ≈ 1.45."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 56.1° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.49",
+        "b": "1.35",
+        "c": "1.65",
+        "d": "1.21"
+      },
+      "explanations": {
+        "a": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(56.1°) ≈ 1.49.",
+        "b": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(56.1°) ≈ 1.49.",
+        "c": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(56.1°) ≈ 1.49.",
+        "d": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(56.1°) ≈ 1.49."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 56.8° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.53",
+        "b": "1.39",
+        "c": "1.69",
+        "d": "1.25"
+      },
+      "explanations": {
+        "a": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(56.8°) ≈ 1.53.",
+        "b": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(56.8°) ≈ 1.53.",
+        "c": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(56.8°) ≈ 1.53.",
+        "d": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(56.8°) ≈ 1.53."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 57.2° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.41",
+        "b": "1.55",
+        "c": "1.71",
+        "d": "1.27"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(57.2°) ≈ 1.55.",
+        "b": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(57.2°) ≈ 1.55.",
+        "c": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(57.2°) ≈ 1.55.",
+        "d": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(57.2°) ≈ 1.55."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 57.6° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.44",
+        "b": "1.58",
+        "c": "1.74",
+        "d": "1.3"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(57.6°) ≈ 1.58.",
+        "b": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(57.6°) ≈ 1.58.",
+        "c": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(57.6°) ≈ 1.58.",
+        "d": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(57.6°) ≈ 1.58."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 58.0° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.46",
+        "b": "1.6",
+        "c": "1.76",
+        "d": "1.32"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(58.0°) ≈ 1.60.",
+        "b": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(58.0°) ≈ 1.60.",
+        "c": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(58.0°) ≈ 1.60.",
+        "d": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(58.0°) ≈ 1.60."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 58.4° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.49",
+        "b": "1.63",
+        "c": "1.79",
+        "d": "1.35"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(58.4°) ≈ 1.63.",
+        "b": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(58.4°) ≈ 1.63.",
+        "c": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(58.4°) ≈ 1.63.",
+        "d": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(58.4°) ≈ 1.63."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 59.1° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.53",
+        "b": "1.83",
+        "c": "1.67",
+        "d": "1.39"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(59.1°) ≈ 1.67.",
+        "b": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(59.1°) ≈ 1.67.",
+        "c": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(59.1°) ≈ 1.67.",
+        "d": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(59.1°) ≈ 1.67."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 59.8° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.58",
+        "b": "1.88",
+        "c": "1.72",
+        "d": "1.44"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(59.8°) ≈ 1.72.",
+        "b": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(59.8°) ≈ 1.72.",
+        "c": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(59.8°) ≈ 1.72.",
+        "d": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(59.8°) ≈ 1.72."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "A student observes minimum Current Output at plate angle θB = 60.4° in Air (µ1 = 1.00). What refractive index µ2 is calculated from this observation?",
+      "answers": {
+        "a": "1.62",
+        "b": "1.92",
+        "c": "1.48",
+        "d": "1.76"
+      },
+      "explanations": {
+        "a": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(60.4°) ≈ 1.76.",
+        "b": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(60.4°) ≈ 1.76.",
+        "c": "Incorrect. Using µ2 = µ1 tan(θB) = 1.00 × tan(60.4°) ≈ 1.76.",
+        "d": "Correct! Using µ2 = µ1 tan(θB) = 1.00 × tan(60.4°) ≈ 1.76."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If an experiment determines refractive index µ2 = 1.63 against the standard material index 1.607, what is the percentage error?",
+      "answers": {
+        "a": "3.83%",
+        "b": "1.43%",
+        "c": "0.33%",
+        "d": "6.73%"
+      },
+      "explanations": {
+        "a": "Incorrect. Percentage error = |1.63 − 1.607| / 1.607 × 100% ≈ 1.43%.",
+        "b": "Correct! Percentage error = |1.63 − 1.607| / 1.607 × 100% ≈ 1.43%.",
+        "c": "Incorrect. Percentage error = |1.63 − 1.607| / 1.607 × 100% ≈ 1.43%.",
+        "d": "Incorrect. Percentage error = |1.63 − 1.607| / 1.607 × 100% ≈ 1.43%."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If an experiment determines refractive index µ2 = 1.58 against the standard material index 1.607, what is the percentage error?",
+      "answers": {
+        "a": "1.68%",
+        "b": "4.08%",
+        "c": "0.58%",
+        "d": "6.98%"
+      },
+      "explanations": {
+        "a": "Correct! Percentage error = |1.58 − 1.607| / 1.607 × 100% ≈ 1.68%.",
+        "b": "Incorrect. Percentage error = |1.58 − 1.607| / 1.607 × 100% ≈ 1.68%.",
+        "c": "Incorrect. Percentage error = |1.58 − 1.607| / 1.607 × 100% ≈ 1.68%.",
+        "d": "Incorrect. Percentage error = |1.58 − 1.607| / 1.607 × 100% ≈ 1.68%."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If an experiment determines refractive index µ2 = 1.55 against the standard material index 1.520, what is the percentage error?",
+      "answers": {
+        "a": "4.37%",
+        "b": "0.87%",
+        "c": "7.27%",
+        "d": "1.97%"
+      },
+      "explanations": {
+        "a": "Incorrect. Percentage error = |1.55 − 1.520| / 1.520 × 100% ≈ 1.97%.",
+        "b": "Incorrect. Percentage error = |1.55 − 1.520| / 1.520 × 100% ≈ 1.97%.",
+        "c": "Incorrect. Percentage error = |1.55 − 1.520| / 1.520 × 100% ≈ 1.97%.",
+        "d": "Correct! Percentage error = |1.55 − 1.520| / 1.520 × 100% ≈ 1.97%."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If an experiment determines refractive index µ2 = 1.49 against the standard material index 1.520, what is the percentage error?",
+      "answers": {
+        "a": "4.37%",
+        "b": "0.87%",
+        "c": "7.27%",
+        "d": "1.97%"
+      },
+      "explanations": {
+        "a": "Incorrect. Percentage error = |1.49 − 1.520| / 1.520 × 100% ≈ 1.97%.",
+        "b": "Incorrect. Percentage error = |1.49 − 1.520| / 1.520 × 100% ≈ 1.97%.",
+        "c": "Incorrect. Percentage error = |1.49 − 1.520| / 1.520 × 100% ≈ 1.97%.",
+        "d": "Correct! Percentage error = |1.49 − 1.520| / 1.520 × 100% ≈ 1.97%."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If an experiment determines refractive index µ2 = 1.60 against the standard material index 1.570, what is the percentage error?",
+      "answers": {
+        "a": "4.31%",
+        "b": "0.81%",
+        "c": "1.91%",
+        "d": "7.21%"
+      },
+      "explanations": {
+        "a": "Incorrect. Percentage error = |1.60 − 1.570| / 1.570 × 100% ≈ 1.91%.",
+        "b": "Incorrect. Percentage error = |1.60 − 1.570| / 1.570 × 100% ≈ 1.91%.",
+        "c": "Correct! Percentage error = |1.60 − 1.570| / 1.570 × 100% ≈ 1.91%.",
+        "d": "Incorrect. Percentage error = |1.60 − 1.570| / 1.570 × 100% ≈ 1.91%."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If an experiment determines refractive index µ2 = 1.54 against the standard material index 1.570, what is the percentage error?",
+      "answers": {
+        "a": "4.31%",
+        "b": "0.81%",
+        "c": "1.91%",
+        "d": "7.21%"
+      },
+      "explanations": {
+        "a": "Incorrect. Percentage error = |1.54 − 1.570| / 1.570 × 100% ≈ 1.91%.",
+        "b": "Incorrect. Percentage error = |1.54 − 1.570| / 1.570 × 100% ≈ 1.91%.",
+        "c": "Correct! Percentage error = |1.54 − 1.570| / 1.570 × 100% ≈ 1.91%.",
+        "d": "Incorrect. Percentage error = |1.54 − 1.570| / 1.570 × 100% ≈ 1.91%."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If an experiment determines refractive index µ2 = 1.65 against the standard material index 1.607, what is the percentage error?",
+      "answers": {
+        "a": "5.08%",
+        "b": "1.58%",
+        "c": "2.68%",
+        "d": "7.98%"
+      },
+      "explanations": {
+        "a": "Incorrect. Percentage error = |1.65 − 1.607| / 1.607 × 100% ≈ 2.68%.",
+        "b": "Incorrect. Percentage error = |1.65 − 1.607| / 1.607 × 100% ≈ 2.68%.",
+        "c": "Correct! Percentage error = |1.65 − 1.607| / 1.607 × 100% ≈ 2.68%.",
+        "d": "Incorrect. Percentage error = |1.65 − 1.607| / 1.607 × 100% ≈ 2.68%."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If an experiment determines refractive index µ2 = 1.47 against the standard material index 1.520, what is the percentage error?",
+      "answers": {
+        "a": "3.29%",
+        "b": "5.69%",
+        "c": "2.19%",
+        "d": "8.59%"
+      },
+      "explanations": {
+        "a": "Correct! Percentage error = |1.47 − 1.520| / 1.520 × 100% ≈ 3.29%.",
+        "b": "Incorrect. Percentage error = |1.47 − 1.520| / 1.520 × 100% ≈ 3.29%.",
+        "c": "Incorrect. Percentage error = |1.47 − 1.520| / 1.520 × 100% ≈ 3.29%.",
+        "d": "Incorrect. Percentage error = |1.47 − 1.520| / 1.520 × 100% ≈ 3.29%."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If an experiment determines refractive index µ2 = 1.62 against the standard material index 1.570, what is the percentage error?",
+      "answers": {
+        "a": "5.58%",
+        "b": "2.08%",
+        "c": "8.48%",
+        "d": "3.18%"
+      },
+      "explanations": {
+        "a": "Incorrect. Percentage error = |1.62 − 1.570| / 1.570 × 100% ≈ 3.18%.",
+        "b": "Incorrect. Percentage error = |1.62 − 1.570| / 1.570 × 100% ≈ 3.18%.",
+        "c": "Incorrect. Percentage error = |1.62 − 1.570| / 1.570 × 100% ≈ 3.18%.",
+        "d": "Correct! Percentage error = |1.62 − 1.570| / 1.570 × 100% ≈ 3.18%."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If an experiment determines refractive index µ2 = 1.51 against the standard material index 1.570, what is the percentage error?",
+      "answers": {
+        "a": "6.22%",
+        "b": "3.82%",
+        "c": "2.72%",
+        "d": "9.12%"
+      },
+      "explanations": {
+        "a": "Incorrect. Percentage error = |1.51 − 1.570| / 1.570 × 100% ≈ 3.82%.",
+        "b": "Correct! Percentage error = |1.51 − 1.570| / 1.570 × 100% ≈ 3.82%.",
+        "c": "Incorrect. Percentage error = |1.51 − 1.570| / 1.570 × 100% ≈ 3.82%.",
+        "d": "Incorrect. Percentage error = |1.51 − 1.570| / 1.570 × 100% ≈ 3.82%."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    }
+  ]
+}
