@@ -11,7 +11,7 @@ This experiment demonstrates the phenomenon of polarization of light by reflecti
 
 The simulation helps students understand the relationship between Brewster's Angle and the refractive index of a transparent medium through visualization and practical experimentation.
 
-**Name of Developer |** Anand Kumar
+**Name of Developer |**Anand Kumar**
 :--|:--|
 **Institute** | Rajkiya Engineering College, Banda
 **Email id** | [anandakkumar81@gmail.com]
