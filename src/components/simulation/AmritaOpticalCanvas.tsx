@@ -1,12 +1,10 @@
 import React, { useRef, useState } from 'react';
-import { Sparkles, Eye, EyeOff } from 'lucide-react';
 import { useLab } from '../../context/LabContext';
 import { HELP_TOUR_STEPS, RACK_INSTRUMENTS } from '../../data/educationalContent';
 import {
   degToRad,
   formatSevenSegmentCurrent,
   MATERIAL_OPTIONS,
-  MEDIUM_OPTIONS,
 } from '../../physics/brewsterPhysics';
 import { InstrumentId } from '../../types/lab';
 
@@ -26,14 +24,9 @@ export const AmritaOpticalCanvas: React.FC = () => {
     placed,
     allPlaced,
     placeInstrument,
-    autoAssembleAll,
     viewMode,
     lightOn,
     plateAngle,
-    showResult,
-    showLaserRays,
-    setShowLaserRays,
-    mediumId,
     materialId,
     physics,
     helpOpen,
@@ -46,7 +39,6 @@ export const AmritaOpticalCanvas: React.FC = () => {
   const [draggingId, setDraggingId] = useState<InstrumentId | null>(null);
   const [dragPos, setDragPos] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
 
-  const mediumObj = MEDIUM_OPTIONS.find((m) => m.id === mediumId) ?? MEDIUM_OPTIONS[0];
   const materialObj = MATERIAL_OPTIONS.find((m) => m.id === materialId) ?? MATERIAL_OPTIONS[0];
 
   const getSvgCoords = (clientX: number, clientY: number) => {
@@ -123,48 +115,8 @@ export const AmritaOpticalCanvas: React.FC = () => {
     ? RACK_INSTRUMENTS.findIndex((item) => item.id === nextUnplacedItem.id)
     : -1;
 
-  const guideStepText = !allPlaced
-    ? 'Step 1 of 3: Drag each of the 5 instruments onto its white slot on the table (or click Auto-Assemble).'
-    : !lightOn
-      ? 'Step 2 of 3: Click "SWITCH ON LIGHT" in the right VARIABLES panel to turn on the Emitter.'
-      : physics.isAtBrewster
-        ? `Brewster’s Angle Reached (${Math.abs(plateAngle).toFixed(1)}°)! Current is minimum (${currentDisplayStr} mA). Check "Show Result" or click "Record".`
-        : 'Step 3 of 3: Adjust "Rotate Glass Plate" until Current Output reaches its minimum (~01.0000 mA).';
-
   return (
     <div className="flex flex-col items-center w-full">
-      {/* Helpful beginner instruction & quick action bar */}
-      <div className="w-full max-w-[760px] mb-2 flex flex-wrap items-center justify-between gap-2 rounded bg-white border border-slate-300 px-3 py-2 text-xs shadow-xs">
-        <div
-          className={`flex-1 min-w-[200px] font-medium ${
-            allPlaced && lightOn && physics.isAtBrewster
-              ? 'text-emerald-800'
-              : 'text-slate-700'
-          }`}
-        >
-          {guideStepText}
-        </div>
-        {!allPlaced ? (
-          <button
-            type="button"
-            onClick={autoAssembleAll}
-            className="inline-flex items-center gap-1 rounded bg-[#1976d2] hover:bg-[#1565c0] px-2.5 py-1 text-[11px] font-semibold text-white transition cursor-pointer shrink-0"
-          >
-            <Sparkles className="w-3 h-3" /> Auto-Assemble
-          </button>
-        ) : (
-          <button
-            type="button"
-            onClick={() => setShowLaserRays(!showLaserRays)}
-            className="inline-flex items-center gap-1 rounded border border-slate-300 bg-slate-50 hover:bg-slate-100 px-2 py-1 text-[11px] font-medium text-slate-700 cursor-pointer shrink-0"
-            title="Toggle visible laser ray & 90° angle overlay"
-          >
-            {showLaserRays ? <Eye className="w-3 h-3 text-[#1976d2]" /> : <EyeOff className="w-3 h-3" />}
-            {showLaserRays ? 'Laser Rays: ON' : 'Laser Rays: OFF'}
-          </button>
-        )}
-      </div>
-
       {/* Main Centered 700x560 Canvas Frame (Amrita style) */}
       <div className="relative w-full max-w-[760px] bg-white p-2 rounded border border-slate-300 shadow-md">
         <svg
@@ -565,7 +517,7 @@ export const AmritaOpticalCanvas: React.FC = () => {
           )}
 
           {/* ==================== CLARITY UPGRADE: VISIBLE LASER BEAM & ORTHOGONALITY ==================== */}
-          {allPlaced && lightOn && showLaserRays && (
+          {allPlaced && lightOn && (
             <g pointerEvents="none">
               {/* Incident Beam: Emitter -> Polariser -> Material Plate */}
               <line
@@ -690,35 +642,6 @@ export const AmritaOpticalCanvas: React.FC = () => {
           )}
         </svg>
 
-        {/* ==================== SHOW RESULT CANVAS OVERLAY CARD ==================== */}
-        {allPlaced && showResult && (
-          <div className="mt-2 rounded-md border border-blue-200 bg-blue-50 px-3.5 py-2.5 text-xs text-slate-800 flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <span className="font-bold text-[#1976d2] uppercase tracking-wide mr-2">
-                Result ({materialObj.name} in {mediumObj.name}):
-              </span>
-              <span>
-                Brewster&apos;s Angle (θ<sub>B</sub>) ={' '}
-                <strong className="font-mono-tech text-emerald-700 text-sm">
-                  {physics.brewsterAngleDeg.toFixed(2)}°
-                </strong>
-              </span>
-              <span className="mx-2 text-slate-400">|</span>
-              <span>
-                Refractive Index (µ<sub>2</sub> = µ<sub>1</sub> tan θ<sub>B</sub>) ={' '}
-                <strong className="font-mono-tech text-blue-900 text-sm">
-                  {(physics.mu1 * Math.tan(degToRad(physics.brewsterAngleDeg))).toFixed(3)}
-                </strong>
-              </span>
-            </div>
-            <div className="text-[11px] font-medium text-emerald-800">
-              {physics.isAtBrewster
-                ? '✓ Live plate is aligned at θB (Minimum current 01.0000)'
-                : `Tip: Set slider to ±${physics.brewsterAngleDeg.toFixed(1)}° to observe minimum current`}
-            </div>
-          </div>
-        )}
-
         {/* ==================== HELP (?) BOTTOM-LEFT INTERACTIVE TOUR ==================== */}
         {helpOpen && (
           <div className="mt-2 rounded-md bg-slate-900 text-white px-4 py-3 text-xs shadow-lg flex flex-wrap items-center justify-between gap-3">
@@ -763,10 +686,6 @@ export const AmritaOpticalCanvas: React.FC = () => {
         )}
       </div>
 
-      {/* Amrita attribution footer matching simulation layout */}
-      <div className="mt-2 text-[11px] text-slate-500 text-center">
-        Interactive Virtual Labs Optics Bench • Inspired by Amrita Virtual Labs Brewster&apos;s Angle Determination (Enhanced with Live Ray Visualization &amp; Measurements)
-      </div>
     </div>
   );
 };

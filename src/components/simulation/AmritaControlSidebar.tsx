@@ -8,7 +8,6 @@ import {
 } from 'lucide-react';
 import { useLab } from '../../context/LabContext';
 import {
-  degToRad,
   formatSevenSegmentCurrent,
   MATERIAL_OPTIONS,
   MEDIUM_OPTIONS,
@@ -51,8 +50,6 @@ export const AmritaControlSidebar: React.FC = () => {
     setPlateAngle,
     hasRotatedPlate,
     markPlateRotated,
-    showResult,
-    setShowResult,
     resetSimulation,
     physics,
     observations,
@@ -64,19 +61,16 @@ export const AmritaControlSidebar: React.FC = () => {
 
   const sliderPercent = ((plateAngle + 90) / 180) * 100;
 
-  // Step-by-step arrow guide from initial step through final step:
+  // Step-by-step arrow guide from initial setup through recording:
   // 1. !allPlaced -> arrow shown on optical bench rack & table slots
   // 2. allPlaced && !lightOn -> arrow above SWITCH ON LIGHT
   // 3. allPlaced && lightOn && !hasRotatedPlate && observations.length === 0 -> arrow above Rotate Glass Plate
   // 4. allPlaced && lightOn && hasRotatedPlate && observations.length === 0 -> arrow above Record (vanishes after first click)
-  // 5. allPlaced && lightOn && observations.length >= 1 && !showResult -> arrow above Show Result
   const arrowOnLight = allPlaced && !lightOn;
   const arrowOnRotate =
     allPlaced && lightOn && !hasRotatedPlate && observations.length === 0;
   const arrowOnRecord =
     allPlaced && lightOn && hasRotatedPlate && observations.length === 0;
-  const arrowOnShowResult =
-    allPlaced && lightOn && observations.length >= 1 && !showResult;
 
   return (
     <aside className="w-full lg:w-[340px] xl:w-[360px] shrink-0 bg-white border border-slate-300 rounded shadow-sm overflow-hidden flex flex-col">
@@ -275,38 +269,14 @@ export const AmritaControlSidebar: React.FC = () => {
               </div>
             </div>
 
-            {/* 6. Show Result Checkbox & Reset Button */}
-            <div className="pt-1 border-t border-slate-200 space-y-1">
-              {arrowOnShowResult && (
-                <div className="flex justify-start pl-3">
-                  <LargeRedGuideArrow label="View Final Result" />
-                </div>
-              )}
-
-              <div className="flex items-center justify-between">
-                <label
-                  className={`inline-flex items-center gap-2 font-semibold text-slate-800 cursor-pointer rounded px-1.5 py-1 ${
-                    arrowOnShowResult ? 'ring-2 ring-red-500 bg-red-50' : ''
-                  }`}
-                >
-                  <input
-                    type="checkbox"
-                    checked={showResult}
-                    disabled={!allPlaced}
-                    onChange={(e) => setShowResult(e.target.checked)}
-                    className="h-4 w-4 accent-[#e91e63] rounded cursor-pointer"
-                  />
-                  <span>Show Result</span>
-                </label>
-
-                <button
-                  type="button"
-                  onClick={resetSimulation}
-                  className="inline-flex items-center gap-1 rounded border border-slate-300 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 text-xs font-bold text-slate-700 transition cursor-pointer"
-                >
-                  <RotateCcw className="w-3.5 h-3.5" /> Reset
-                </button>
-              </div>
+            <div className="pt-1 border-t border-slate-200 flex justify-end">
+              <button
+                type="button"
+                onClick={resetSimulation}
+                className="inline-flex items-center gap-1 rounded border border-slate-300 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 text-xs font-bold text-slate-700 transition cursor-pointer"
+              >
+                <RotateCcw className="w-3.5 h-3.5" /> Reset
+              </button>
             </div>
           </div>
         )}
@@ -375,30 +345,6 @@ export const AmritaControlSidebar: React.FC = () => {
                 </div>
               </div>
             </div>
-
-            {allPlaced && showResult && (
-              <div className="rounded border border-emerald-300 bg-emerald-50 p-2.5 space-y-1 text-emerald-950">
-                <div className="font-bold text-[11px] uppercase tracking-wide text-emerald-800">
-                  Calculated Verification
-                </div>
-                <div className="flex justify-between">
-                  <span>Brewster&apos;s Angle (θB = tan⁻¹(µ₂/µ₁)):</span>
-                  <strong className="font-mono-tech">{physics.brewsterAngleDeg.toFixed(2)}°</strong>
-                </div>
-                <div className="flex justify-between">
-                  <span>Refractive Index (µ₂ = µ₁ tan θB):</span>
-                  <strong className="font-mono-tech">
-                    {(physics.mu1 * Math.tan(degToRad(physics.brewsterAngleDeg))).toFixed(3)}
-                  </strong>
-                </div>
-                <div className="flex justify-between">
-                  <span>Reflected + Refracted Angle:</span>
-                  <strong className="font-mono-tech">
-                    {(physics.incidentAngleDeg + physics.refractionAngleDeg).toFixed(1)}°
-                  </strong>
-                </div>
-              </div>
-            )}
 
             <div className="text-[11px] text-slate-600 bg-slate-50 rounded border border-slate-200 px-2.5 py-1.5 flex items-center justify-between">
               <span>Recorded Readings:</span>

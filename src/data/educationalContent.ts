@@ -47,16 +47,15 @@ export const RACK_INSTRUMENTS: RackInstrumentInfo[] = [
   },
 ];
 
-// Exact 8-step Help (?) tour from Amrita simulation (made clear and actionable)
+// Seven-step simulator help tour
 export const HELP_TOUR_STEPS = [
-  'Step 1: Drag each of the 5 instruments from the top rack to its highlighted slot on the optical table (or click any instrument / "Auto-Assemble").',
+  'Step 1: Drag each of the 5 instruments from the top rack to its highlighted slot on the optical table.',
   'Step 2: Use the "Side View" and "Top View" radio buttons to inspect the optical bench from elevation or bird’s-eye view.',
   'Step 3: Choose the surrounding medium (Air, Helium, Hydrogen, or Carbon Dioxide) using the "Choose Medium" dropdown.',
   'Step 4: Choose the reflecting dielectric material (Topaz µ = 1.607, Crown Glass µ = 1.52, or Flint Glass µ = 1.57) using "Choose Material".',
   'Step 5: Click "SWITCH ON LIGHT" to energize the emitter and illuminate the Current Output Unit display and laser rays.',
   'Step 6: Adjust the "Rotate Glass Plate" slider (-90° to 90°) until the Current Output Unit reaches its minimum (~01.0000). That angle is Brewster’s angle θB!',
-  'Step 7: Check "Show Result" to reveal the calculated Brewster’s angle, refractive index µ₂ = µ₁ tan(θB), and 90° ray orthogonality.',
-  'Step 8: Click "Reset" anytime to return all instruments to the rack and start a fresh material trial.',
+  'Step 7: Click "Reset" anytime to return all instruments to the rack and start a fresh material trial.',
 ];
 
 export interface QuizQuestion {

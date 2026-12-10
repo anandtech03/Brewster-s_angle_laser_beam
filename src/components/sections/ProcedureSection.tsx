@@ -9,7 +9,7 @@ export const ProcedureSection: React.FC = () => {
   const steps = [
     {
       title: '1. Assemble the Optical Bench',
-      body: 'Drag all 5 instruments from the top equipment rack onto their highlighted drop-zones on the optical breadboard table: Material Holder, Polariser, Detector, Current Output Unit, and Emitter (or click "Auto-Assemble Bench"). Once placed, the BNC cable, sample plate, and magnified 360° protractor appear.',
+      body: 'Drag all 5 instruments from the top equipment rack onto their highlighted drop-zones on the optical breadboard table: Material Holder, Polariser, Detector, Current Output Unit, and Emitter. Once placed, the BNC cable, sample plate, and magnified 360° protractor appear.',
     },
     {
       title: '2. Choose View, Medium & Material',
@@ -24,8 +24,8 @@ export const ProcedureSection: React.FC = () => {
       body: 'Use the "Rotate Glass Plate" slider (−90° to +90°, step 0.1°) or the ±0.1° fine buttons. Watch the Current Output Unit drop sharply to its minimum (~01.0000 mA). At this exact angle (Brewster’s angle θB), the reflected p-polarized ray vanishes and the reflected and refracted directions form a 90° right angle.',
     },
     {
-      title: '5. Record Readings & Verify Result',
-      body: 'Click "Record" inside MEASUREMENTS at multiple angles to plot the current dip curve. Check "Show Result" to verify θB = tan⁻¹(µ₂ / µ₁) and µ₂ = µ₁ tan(θB). Click "Reset" to repeat for another material.',
+      title: '5. Record Readings & Verify Brewster’s Law',
+      body: 'Click "Record" inside MEASUREMENTS at multiple angles to plot the current dip curve. Use the angle at minimum current to verify Brewster’s law: θB = tan⁻¹(µ₂ / µ₁). Click "Reset" to repeat for another material.',
     },
   ];
 

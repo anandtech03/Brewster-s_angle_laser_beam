@@ -1,7 +1,7 @@
 ### Procedure
 
 #### 1. Assemble the Optical Breadboard Bench
-1. Drag each of the 5 components from the upper equipment rack onto its highlighted white drop-zone on the optical table (or click any component / **Auto-Assemble Bench**):
+1. Drag each of the 5 components from the upper equipment rack onto its highlighted white drop-zone on the optical table:
    - **Current Output Unit** (far left)
    - **Detector** (mid-left on micrometer stage)
    - **Material Holder** (center rotary stage)
@@ -18,4 +18,4 @@
 6. Click **SWITCH ON LIGHT** to illuminate the 7-segment display on the **Current Output Unit** and visualize the incident, refracted, and reflected laser rays.
 7. Adjust the **Rotate Glass Plate** slider (`-90°` to `+90°`, step `0.1°`) and fine `±0.1°` buttons while observing the **Current Output Unit**.
 8. Record multiple readings using **Record** in the **MEASUREMENTS** panel to plot the intensity dip curve and locate the exact minimum (`01.0000 mA`).
-9. Check **Show Result** to display the verified Brewster's angle ($\theta_B = \tan^{-1}(\mu_2/\mu_1)$) and refractive index ($\mu_2 = \mu_1 \tan\theta_B$). Click **Reset** to repeat for another material.
+9. Use the angle at minimum current to verify Brewster's law ($\theta_B = \tan^{-1}(\mu_2/\mu_1)$). Click **Reset** to repeat for another material.

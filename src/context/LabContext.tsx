@@ -67,7 +67,6 @@ interface LabContextValue {
   placed: PlacedMap;
   allPlaced: boolean;
   placeInstrument: (id: InstrumentId) => void;
-  autoAssembleAll: () => void;
 
   viewMode: ViewMode;
   setViewMode: (v: ViewMode) => void;
@@ -84,12 +83,6 @@ interface LabContextValue {
   setPlateAngle: (deg: number) => void;
   hasRotatedPlate: boolean;
   markPlateRotated: () => void;
-
-  showResult: boolean;
-  setShowResult: (val: boolean) => void;
-
-  showLaserRays: boolean;
-  setShowLaserRays: (val: boolean) => void;
 
   resetSimulation: () => void;
 
@@ -136,8 +129,6 @@ export const LabProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [lightOn, setLightOn] = useState<boolean>(false);
   const [plateAngle, setPlateAngleRaw] = useState<number>(0);
   const [hasRotatedPlate, setHasRotatedPlate] = useState<boolean>(false);
-  const [showResult, setShowResult] = useState<boolean>(false);
-  const [showLaserRays, setShowLaserRays] = useState<boolean>(true);
   const [observations, setObservations] = useState<ObservationRow[]>([]);
 
   const [helpOpen, setHelpOpen] = useState<boolean>(false);
@@ -201,16 +192,6 @@ export const LabProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     setPlaced((prev) => ({ ...prev, [id]: true }));
   }, []);
 
-  const autoAssembleAll = useCallback(() => {
-    setPlaced({
-      currentUnit: true,
-      detector: true,
-      materialHolder: true,
-      polariser: true,
-      emitter: true,
-    });
-  }, []);
-
   const toggleLight = useCallback(() => {
     setLightOn((v) => !v);
   }, []);
@@ -233,7 +214,6 @@ export const LabProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     setLightOn(false);
     setPlateAngleRaw(0);
     setHasRotatedPlate(false);
-    setShowResult(false);
     setObservations([]);
   }, []);
 
@@ -295,7 +275,6 @@ export const LabProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         placed,
         allPlaced,
         placeInstrument,
-        autoAssembleAll,
         viewMode,
         setViewMode,
         mediumId,
@@ -308,10 +287,6 @@ export const LabProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         setPlateAngle,
         hasRotatedPlate,
         markPlateRotated,
-        showResult,
-        setShowResult,
-        showLaserRays,
-        setShowLaserRays,
         resetSimulation,
         physics,
         observations,
