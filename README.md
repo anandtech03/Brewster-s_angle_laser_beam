@@ -3,7 +3,7 @@
 **Discipline** | Information Technology
 :--|:--|
 **Lab** | Engineering Physics Virtual Lab
-**Experiment** | Brewster's Angle and Laser Beam
+**Experiment** | Brewster's Angle Determination Using Laser Beam
 
 ### About the Experiment
 

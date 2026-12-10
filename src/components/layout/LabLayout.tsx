@@ -219,7 +219,7 @@ export const LabLayout: React.FC<{ children: React.ReactNode }> = ({ children })
           {/* Centered Blue Experiment Title + Horizontal Divider (matches screenshot) */}
           <div className="border-b border-slate-200 pb-4 mb-6 text-center">
             <h1 className="text-xl sm:text-2xl font-semibold text-[#1f6ba6] tracking-tight font-sans">
-              To determine the Brewster&apos;s Angle using Laser Beam
+              Brewster&apos;s Angle Determination Using Laser Beam
             </h1>
           </div>
 
@@ -264,7 +264,7 @@ export const LabLayout: React.FC<{ children: React.ReactNode }> = ({ children })
               />
             </div>
             <div className="px-4 py-2 bg-slate-50 border-t border-slate-200 flex items-center justify-between text-xs text-slate-600">
-              <span>To determine the Brewster&apos;s Angle using Laser Beam — Simulation Video</span>
+              <span>Brewster&apos;s Angle Determination Using Laser Beam — Simulation Video</span>
               <a
                 href="https://youtu.be/ZlvAfXaG97E?si=0zLwWg1BWE9aTj6h"
                 target="_blank"
