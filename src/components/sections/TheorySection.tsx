@@ -1,7 +1,6 @@
 import React from 'react';
 import { ArrowRight, PlayCircle } from 'lucide-react';
 import { useLab } from '../../context/LabContext';
-import { MATERIAL_OPTIONS } from '../../physics/brewsterPhysics';
 
 export const TheorySection: React.FC = () => {
   const { setActiveSection, setVideoModalOpen } = useLab();
@@ -232,41 +231,6 @@ export const TheorySection: React.FC = () => {
           <p>
             Where, <em>µ</em><sub>2</sub> is the refractive index of the reflecting surface and <em>µ</em><sub>1</sub> is the refractive index of the surrounding medium. The refracted ray so produced will be partially polarized. As the refractive index changes the polarizing angle differs but it is independent of the wavelength of light used.
           </p>
-        </div>
-      </div>
-
-      {/* Reference Table for Quick Student Verification */}
-      <div className="pt-2">
-        <div className="overflow-x-auto">
-          <table className="w-full text-xs text-left border-collapse border border-slate-200 rounded">
-            <thead>
-              <tr className="bg-slate-100 text-slate-800 border-b border-slate-200">
-                <th className="py-2 px-3 border-r border-slate-200">Material</th>
-                <th className="py-2 px-3 border-r border-slate-200">Refractive Index (µ₂)</th>
-                <th className="py-2 px-3 border-r border-slate-200">Brewster&apos;s Angle in Air (µ₁ = 1)</th>
-                <th className="py-2 px-3">Expected Detector Minimum</th>
-              </tr>
-            </thead>
-            <tbody>
-              {MATERIAL_OPTIONS.map((mat) => {
-                const tb = ((Math.atan(mat.mu) * 180) / Math.PI).toFixed(2);
-                return (
-                  <tr key={mat.id} className="border-b border-slate-100">
-                    <td className="py-2 px-3 border-r border-slate-200 font-semibold text-slate-800">
-                      {mat.name}
-                    </td>
-                    <td className="py-2 px-3 border-r border-slate-200 font-mono-tech">{mat.mu}</td>
-                    <td className="py-2 px-3 border-r border-slate-200 font-mono-tech font-bold text-[#1976d2]">
-                      {tb}°
-                    </td>
-                    <td className="py-2 px-3 font-mono-tech text-emerald-700 font-semibold">
-                      01.0000 mA
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
         </div>
       </div>
 

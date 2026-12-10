@@ -21,21 +21,6 @@ export const AimSection: React.FC = () => {
         </p>
       </div>
 
-      <div className="pt-2">
-        <div className="space-y-2.5">
-          <h3 className="text-sm font-bold text-[#1e4e79] uppercase tracking-wide font-sans">
-            Apparatus Required
-          </h3>
-          <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-700">
-            <li>Material Holder (rotary goniometer stage with 360° protractor)</li>
-            <li>Polariser (linear polariser aligned to p-polarization)</li>
-            <li>Detector (photodiode on micrometer translation stage)</li>
-            <li>Current Output Unit (digital microammeter display)</li>
-            <li>Emitter (monochromatic laser light source)</li>
-          </ul>
-        </div>
-      </div>
-
       <div className="pt-4 border-t border-slate-100 flex flex-wrap gap-3">
         <button
           type="button"

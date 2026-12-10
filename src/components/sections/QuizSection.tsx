@@ -8,7 +8,6 @@ interface QuizSectionProps {
   title: string;
   subtitle: string;
   questions: QuizQuestion[];
-  totalBankSize?: number;
   answers: Record<number, number>;
   onSelectAnswer: (qId: number, optIdx: number) => void;
   submitted: boolean;
@@ -21,7 +20,6 @@ export const QuizSection: React.FC<QuizSectionProps> = ({
   title,
   subtitle,
   questions,
-  totalBankSize = questions.length,
   answers,
   onSelectAnswer,
   submitted,
@@ -54,9 +52,6 @@ export const QuizSection: React.FC<QuizSectionProps> = ({
             {title}
           </h2>
           <p className="text-sm text-slate-600">{subtitle}</p>
-          <p className="text-xs text-[#1f6ba6] mt-1 font-medium">
-            Showing {questions.length} randomly selected questions from {totalBankSize}-question bank (changes on every refresh)
-          </p>
         </div>
 
         <div className="flex items-center gap-2">

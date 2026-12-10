@@ -7,7 +7,6 @@ import { QuizSection } from './components/sections/QuizSection';
 import { ProcedureSection } from './components/sections/ProcedureSection';
 import { SimulationSection } from './components/simulation/SimulationSection';
 import { ReferencesSection } from './components/sections/ReferencesSection';
-import { POSTTEST_BANK, PRETEST_BANK } from './data/questionBank';
 
 const LabContent: React.FC = () => {
   const {
@@ -37,7 +36,6 @@ const LabContent: React.FC = () => {
           title="Pretest"
           subtitle="Assess your prerequisite understanding of polarization, reflection, and Snell's law before starting the simulation."
           questions={pretestQuestions}
-          totalBankSize={PRETEST_BANK.length}
           answers={pretestAnswers}
           onSelectAnswer={setPretestAnswer}
           submitted={pretestSubmitted}
@@ -56,7 +54,6 @@ const LabContent: React.FC = () => {
           title="Posttest"
           subtitle="Evaluate your conceptual mastery after performing the Brewster's angle virtual experiment."
           questions={posttestQuestions}
-          totalBankSize={POSTTEST_BANK.length}
           answers={posttestAnswers}
           onSelectAnswer={setPosttestAnswer}
           submitted={posttestSubmitted}
